@@ -35,11 +35,7 @@ class Settings(BaseSettings):
     )
     ENVIRONMENT: Literal["development", "local", "staging", "production"] = "local"
     TIMEZONE: str = "UTC"  # IANA timezone (e.g. "UTC", "Europe/Warsaw", "America/New_York")
-    MODELS_CACHE_DIR: Path = Path("./models_cache")
-    MEDIA_DIR: Path = Path("./media")
-    MAX_UPLOAD_SIZE_MB: int = 50  # Max file upload size in MB
-    # Soft per-org storage cap surfaced on /billing — not enforced yet (5 GB).
-    STORAGE_SOFT_LIMIT_BYTES: int = 5 * 1024 * 1024 * 1024
+
 
     LOGFIRE_TOKEN: str | None = None
     LOGFIRE_SERVICE_NAME: str = "agenda_rest_api"
@@ -94,8 +90,6 @@ class Settings(BaseSettings):
     ALGORITHM: str = "HS256"
 
     # Public URL of the frontend; used to build OAuth redirect targets and
-    # Stripe checkout/portal return URLs. Always declared (not gated) because
-    # the billing model_validator references it unconditionally.
     FRONTEND_URL: str = "http://localhost:3000"
 
     API_KEY: str = "change-me-in-production"
@@ -134,25 +128,7 @@ class Settings(BaseSettings):
     PREFECT_API_URL: str = "http://localhost:4200/api"
     # Only required when PREFECT_CLOUD=true (your workspace API key)
     PREFECT_API_KEY: str | None = None
-    OPENAI_API_KEY: str = ""
-    AI_MODEL: str = "gpt-5.5"
-    AI_TEMPERATURE: float = 0.7
-    AI_THINKING_ENABLED: bool = False
-    AI_THINKING_EFFORT: str = "medium"  # "low", "medium", "high"
-    AI_AVAILABLE_MODELS: list[str] = [
-        "gpt-5.5",
-        "gpt-5.5-pro",
-        "gpt-5.4",
-        "gpt-5.4-pro",
-        "gpt-5.4-mini",
-        "gpt-5.4-nano",
-        "gpt-5-mini",
-        "gpt-5-nano",
-        "gpt-5",
-        "gpt-4.1",
-    ]
-    AI_FRAMEWORK: str = "none"
-    LLM_PROVIDER: str = "openai"
+
 
     CORS_ORIGINS: list[str] = [
         "http://localhost:3000",

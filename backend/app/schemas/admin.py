@@ -26,16 +26,3 @@ class AdminStats(BaseSchema):
         description="Monthly recurring revenue in cents. 0 when billing disabled.",
     )
 
-
-class StripeEventRead(BaseSchema, TimestampSchema):
-    id: UUID
-    stripe_event_id: str
-    event_type: str
-    status: str
-    error: str | None = None
-    payload: dict[str, Any] = Field(default_factory=dict)
-
-
-class StripeEventList(BaseSchema):
-    items: list[StripeEventRead]
-    total: int

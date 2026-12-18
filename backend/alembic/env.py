@@ -10,11 +10,11 @@ from sqlmodel import SQLModel
 from app.core.config import settings
 
 # Import all models here to ensure they are registered with metadata
-from app.db.models.user import User  # noqa: F401
-from app.db.models.conversation import Conversation, Message, ToolCall  # noqa: F401
-from app.db.models.message_rating import MessageRating  # noqa: F401
-from app.db.models.session import Session  # noqa: F401
-from app.db.models.chat_file import ChatFile  # noqa: F401
+from app.db.models.agenda import AgendaItem
+from app.db.models.source import ScrapeSource
+from app.db.models.keyword import Keyword
+from app.db.models.scrape_run import ScrapeRun
+from app.db.models.word_match import KeywordMatch
 
 config = context.config
 

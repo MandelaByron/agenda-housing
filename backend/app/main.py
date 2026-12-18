@@ -86,22 +86,6 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title=settings.PROJECT_NAME,
         summary="FastAPI application with Logfire observability",
-        description="""
-My FastAPI project
-
-## Features
-- **Authentication**: JWT-based authentication with refresh tokens
-- **API Key**: Header-based API key authentication
-- **Database**: Async database operations
-- **Redis**: Caching and session storage
-- **Rate Limiting**: Request rate limiting per client
-- **Observability**: Logfire integration for tracing and monitoring
-
-## Documentation
-
-- [Swagger UI](/docs) - Interactive API documentation
-- [ReDoc](/redoc) - Alternative documentation view
-        """.strip(),
         version="0.1.0",
         openapi_url=openapi_url,
         docs_url=docs_url,
