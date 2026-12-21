@@ -1,7 +1,11 @@
 import re
+from collections.abc import Sequence
+from datetime import date, datetime
+
 import requests
-from datetime import datetime
 from dateutil import parser
+
+from app.crawler.items import MatchedKeyword
 
 HOUSING_TERMS = [
     "Property", "Affordable Housing", "Low-Income Housing", "Workforce Housing",
@@ -24,15 +28,110 @@ TARGET_WORDS = [
     "Neighborhood Revitalization", "Economic Mobility", "Equity", "Election", "Land Acknowledgement Statement"
 ] + HOUSING_TERMS
 
-PATTERN = re.compile(r'\b(?:' + '|'.join(map(re.escape, TARGET_WORDS)) + r')\b', re.IGNORECASE)
-#re.compile(r'\b(?:' + '|'.join(map(re.escape, target_words)) + r')\b', re.IGNORECASE)
+_UNICODE_SPACES_RE = re.compile(r"[\u00a0\u1680\u2000-\u200a\u202f\u205f\u3000]")
+_ZERO_WIDTH_RE = re.compile(r"[\u00ad\u200b\u200c\u200d\ufeff]")
+_HORIZONTAL_WHITESPACE_RE = re.compile(r"[ \t\f\v]+")
+_EXCESS_NEWLINES_RE = re.compile(r"\n{3,}")
+
+
+def normalize_text(text: str) -> str:
+    """Normalize extracted document text while preserving line and paragraph breaks.
+
+    Safe to call once at the end of extraction before keyword matching so that
+    character offsets remain exact and idempotent.
+    """
+    if not text:
+        return ""
+
+    normalized = text.replace("\r\n", "\n").replace("\r", "\n")
+    normalized = _ZERO_WIDTH_RE.sub("", normalized)
+    normalized = _UNICODE_SPACES_RE.sub(" ", normalized)
+
+    lines = [_HORIZONTAL_WHITESPACE_RE.sub(" ", line).strip() for line in normalized.split("\n")]
+    normalized = "\n".join(lines)
+    normalized = _EXCESS_NEWLINES_RE.sub("\n\n", normalized)
+    return normalized.strip()
+
+
+def compile_keyword_pattern(
+    keywords: Sequence[str],
+) -> tuple[re.Pattern[str] | None, dict[str, str]]:
+    """Compile a case-insensitive, longest-match-first regex and canonical lookup.
+
+    Uses word-character lookarounds ``(?<!\\w)...(?!\\w)`` instead of ``\\b`` so
+    phrases starting or ending with punctuation (e.g. ``(CEQA)``) still match.
+    Multi-word phrases match across arbitrary whitespace, including line breaks.
+    """
+    lookup: dict[str, str] = {}
+    for raw in keywords:
+        cleaned = " ".join(raw.split())
+        if not cleaned:
+            continue
+        key = cleaned.casefold()
+        lookup.setdefault(key, cleaned)
+
+    if not lookup:
+        return None, {}
+
+    ordered = sorted(lookup.values(), key=len, reverse=True)
+    alternatives = [r"\s+".join(re.escape(part) for part in kw.split()) for kw in ordered]
+    pattern = re.compile(r"(?<!\w)(?:" + "|".join(alternatives) + r")(?!\w)", re.IGNORECASE)
+    return pattern, lookup
+
+
+PATTERN, _KEYWORD_LOOKUP = compile_keyword_pattern(TARGET_WORDS)
+
+
+def find_keyword_matches(
+    text: str,
+    keywords: Sequence[str] | None = None,
+) -> list[MatchedKeyword]:
+    """Find every non-overlapping keyword occurrence and its character offsets in ``text``.
+
+    Uses longest-match-first ordering against the full normalized ``text`` so
+    nested shorter terms (e.g. ``"Housing"`` inside ``"Affordable Housing"``)
+    do not produce duplicate overlapping highlight spans.
+    """
+    if not text:
+        return []
+
+    if keywords is None:
+        pattern, lookup = PATTERN, _KEYWORD_LOOKUP
+    else:
+        pattern, lookup = compile_keyword_pattern(keywords)
+
+    if pattern is None:
+        return []
+
+    matches: list[MatchedKeyword] = []
+    for match in pattern.finditer(text):
+        matched_text = match.group(0)
+        lookup_key = " ".join(matched_text.split()).casefold()
+        canonical = lookup[lookup_key]
+        matches.append(
+            MatchedKeyword(
+                keyword=canonical,
+                matched_text=matched_text,
+                start=match.start(),
+                end=match.end(),
+            )
+        )
+    return matches
+
 
 def contains_target_word(text: str) -> bool:
+    if PATTERN is None:
+        return False
     return bool(PATTERN.search(text))
 
+
 def highlight_keywords(text: str, marker_start: str = "**", marker_end: str = "**") -> str:
-    def replacer(match):
+    if PATTERN is None:
+        return text
+
+    def replacer(match: re.Match[str]) -> str:
         return f"{marker_start}{match.group(0)}{marker_end}"
+
     return PATTERN.sub(replacer, text)
 
 def get_current_year():
@@ -70,6 +169,19 @@ def generate_losaltos_url():
 
     return url
 
+
+
+def parse_meeting_date(date_str: str | None) -> date | None:
+    """Parse a date string into a ``datetime.date`` object, or return ``None``."""
+    if not date_str:
+        return None
+    cleaned = " ".join(date_str.split())
+    if not cleaned:
+        return None
+    try:
+        return parser.parse(cleaned).date()
+    except (ValueError, OverflowError, TypeError):
+        return None
 
 
 def normalize_date(date_str, fallback=None, to_date_only=True):

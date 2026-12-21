@@ -17,6 +17,27 @@ def find_env_file() -> Path | None:
             return env_file
     return None
 
+def scrapy_data_folder() -> Path:
+    current = Path.cwd()
+
+    data_path = current.parent / "data"
+    if data_path.exists():
+        return data_path
+    else:
+        data_path.mkdir(parents=True, exist_ok=True)
+        return data_path
+
+def scrapy_logs_folder() -> Path:
+    current = Path.cwd()
+
+    logs_path = current.parent / "logs"
+    if logs_path.exists():
+        return logs_path
+    else:
+        logs_path.mkdir(parents=True, exist_ok=True)
+        return logs_path
+
+
 
 class Settings(BaseSettings):
     """Application settings."""
