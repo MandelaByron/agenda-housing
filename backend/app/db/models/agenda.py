@@ -1,6 +1,6 @@
 
 
-from datetime import datetime
+from datetime import datetime, date
 import uuid
 from typing import TYPE_CHECKING
 
@@ -38,23 +38,19 @@ class AgendaItem(TimestampMixin, table=True):
 
     title: str = Field(index=True)
 
-    description: str | None = None
-
     source_url: str
 
-    meeting_date: datetime | None = Field(
+    meeting_date: date | None = Field(
         default=None,
         index=True
     )
 
-    published_at: datetime | None = None
-
     extracted_text: str
+
+    content_markdown: str | None = None
 
     content_hash: str = Field(index=True)
 
-
-    first_seen_at: datetime = Field(sa_column=Column(DateTime(timezone=True), nullable=False))
     last_seen_at: datetime = Field(sa_column=Column(DateTime(timezone=True), nullable=True))
     # Relationships
     source: "ScrapeSource" = Relationship(

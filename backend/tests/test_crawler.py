@@ -618,7 +618,7 @@ class TestAgendaCenterSpider:
         for match in item.matched_keywords:
             assert item.text[match.start : match.end] == match.matched_text
 
-    def test_parse_html_data_yields_item_even_without_keyword_matches(self) -> None:
+    def test_parse_html_data_skips_item_without_keyword_matches(self) -> None:
         spider_cls = _load_agenda_center_spider_cls()
         spider = spider_cls()
 
@@ -647,6 +647,4 @@ class TestAgendaCenterSpider:
         )
 
         items = list(spider.parse_html_data(response))
-        assert len(items) == 1
-        assert items[0].matched_keywords == []
-        assert "Discussion of annual trail resurfacing schedule." in items[0].text
+        assert items == []

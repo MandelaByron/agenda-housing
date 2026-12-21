@@ -111,6 +111,8 @@ class agendaCenterSpider(scrapy.Spider):
             return
 
         matched_keywords = find_keyword_matches(agenda_text)
+        if not matched_keywords:
+            return
 
         yield CrawlerItem(
             source_key=meta["source_key"],
@@ -132,6 +134,8 @@ class agendaCenterSpider(scrapy.Spider):
 
         agenda_text, content_markdown = extract_html_content(response.text)
         matched_keywords = find_keyword_matches(agenda_text)
+        if not matched_keywords:
+            return
 
         yield CrawlerItem(
             source_key=meta["source_key"],
