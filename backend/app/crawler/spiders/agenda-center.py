@@ -2,14 +2,13 @@
 import re
 from datetime import datetime
 
-import pymupdf
 import scrapy
 import structlog
 
 from app.core.config import scrapy_data_folder, scrapy_logs_folder
-from app.crawler.extractors import extract_html_text
+from app.crawler.extractors import extract_html_content, extract_pdf_content
 from app.crawler.items import CrawlerItem
-from app.crawler.utils import contains_target_word, find_keyword_matches, parse_meeting_date
+from app.crawler.utils import find_keyword_matches, parse_meeting_date
 
 log = structlog.get_logger()
 
@@ -99,71 +98,39 @@ class agendaCenterSpider(scrapy.Spider):
                 if 'html' in agenda_html_link.lower():
                     yield scrapy.Request(url=agenda_link, meta={'items': response_items}, callback=self.parse_html_data)
                 else:
-                    pass
-                    #yield scrapy.Request(url=agenda_link, meta={'items': response_items}, callback=self.parse_pdf_data)
-   
+                    yield scrapy.Request(url=agenda_link, meta={'items': response_items}, callback=self.parse_pdf_data)
+
     def parse_pdf_data(self, response):
         self.logger.info("Parsing PDF: %s", response.url)
-
         meta = response.meta["items"]
       
-        pdf_text = self.extract_text_from_pdf(response)
-        
-        relevant_items = self.extract_relevant_items(pdf_text)
-
-        if relevant_items:
-            yield CrawlerItem(
-                city=meta["city"],
-                title=meta["title"],
-                date=meta["date"],
-                url=response.url,
-                agenda_items=relevant_items,
-            )
-    
-    def extract_text_from_pdf(self,response):
         try:
-            
-            pdf_document = pymupdf.open(stream=response.body)
-            text_list = []
-            for page_num in range(len(pdf_document)):
-                page = pdf_document.load_page(page_num)
-                text_list.append(page.get_text().strip())
-            pdf_document.close()
-            # Join text from all pages with a double newline to ensure separation
-            text = "\n\n".join(text_list)
-            return text
-        except Exception as e:
-            print(f"Error extracting PDF text: {e}")
-            return ""
-        
-    def extract_relevant_items(self, text):
-        # Regular expression pattern to match agenda items
-        item_pattern = re.compile(r'[^.!?]*[.!?]', re.DOTALL | re.MULTILINE)
-        
-        # Find all matches using the pattern
-        agenda_items = re.findall(item_pattern, text)
-        
-        # Format the matches into a list of agenda items
-        items = []
-        for match in agenda_items:
-            
-            items.append(match.strip())
+            agenda_text, content_markdown = extract_pdf_content(response.body)
+        except Exception as exc:
+            self.logger.error("Error extracting PDF %s: %s", response.url, exc)
+            return
 
-        relevant_items = []
-        for item in items:
-            cleaned = re.sub(r'\s+', ' ', item).strip()
+        matched_keywords = find_keyword_matches(agenda_text)
 
-            if contains_target_word(cleaned):
-                relevant_items.append(cleaned)
-        # Filter items based on containing target words
-        #relevant_items = [re.sub(r'\s+', ' ', item).strip() for item in items if self.contains_target_word(item)]
-        return relevant_items
-    
+        yield CrawlerItem(
+            source_key=meta["source_key"],
+            city=meta["city"],
+            meeting_title=meta["title"],
+            meeting_date=meta["date"],
+            document_url=response.url,
+            document_type="pdf",
+            text=agenda_text,
+            content_markdown=content_markdown,
+            matched_keywords=matched_keywords,
+        )
+
+
+
     def parse_html_data(self, response):
         self.logger.info("Parsing HTML: %s", response.url)
         meta = response.meta["items"]
 
-        agenda_text = extract_html_text(response.text)
+        agenda_text, content_markdown = extract_html_content(response.text)
         matched_keywords = find_keyword_matches(agenda_text)
 
         yield CrawlerItem(
@@ -174,5 +141,6 @@ class agendaCenterSpider(scrapy.Spider):
             document_url=response.url,
             document_type="html",
             text=agenda_text,
+            content_markdown=content_markdown,
             matched_keywords=matched_keywords,
         )

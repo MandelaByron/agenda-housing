@@ -77,6 +77,7 @@ class CrawlerItem(BaseModel):
     document_url: str
     document_type: Literal["html", "pdf"]
     text: str
+    content_markdown: str | None = None
     matched_keywords: list[MatchedKeyword] = Field(default_factory=list)
 
 

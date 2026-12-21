@@ -41,6 +41,7 @@ dependencies = [
     "bs4>=0.0.2",
     "pymupdf>=2.3",
     "structlog>=26.1.0",
+    "markdownify>=1.2.4",
 ]
 
 # PEP 735 dependency group — installed by `uv sync` / `uv sync --dev` and

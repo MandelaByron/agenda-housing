@@ -53,6 +53,21 @@ def normalize_text(text: str) -> str:
     return normalized.strip()
 
 
+def normalize_markdown(text: str) -> str:
+    """Normalize Markdown text while preserving leading list/block indentation."""
+    if not text:
+        return ""
+
+    normalized = text.replace("\r\n", "\n").replace("\r", "\n")
+    normalized = _ZERO_WIDTH_RE.sub("", normalized)
+    normalized = _UNICODE_SPACES_RE.sub(" ", normalized)
+
+    lines = [line.rstrip() for line in normalized.split("\n")]
+    normalized = "\n".join(lines)
+    normalized = _EXCESS_NEWLINES_RE.sub("\n\n", normalized)
+    return normalized.strip()
+
+
 def compile_keyword_pattern(
     keywords: Sequence[str],
 ) -> tuple[re.Pattern[str] | None, dict[str, str]]:

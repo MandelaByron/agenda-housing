@@ -1,17 +1,23 @@
-"""HTML cleaning and structured plain-text extraction for agenda documents.
+"""HTML and PDF cleaning, structured plain-text, and Markdown extraction.
 
 ``clean_html`` returns a cleaned BeautifulSoup ``Tag`` representing the main
-document content so that plain-text extraction now and Markdown conversion
-(e.g. via ``markdownify``) later can share the same cleaning pipeline.
+document content so that plain-text extraction and ``markdownify`` conversion
+share the same cleaning pipeline.
+
+PDF extraction uses PyMuPDF's built-in layout engine (via ``pymupdf4llm``) in
+a single pass to produce both normalized Markdown and plain text.
 """
 
 from __future__ import annotations
 
 import re
 
+import pymupdf
+import pymupdf4llm
 from bs4 import BeautifulSoup, Comment, NavigableString, Tag
+from markdownify import MarkdownConverter
 
-from app.crawler.utils import normalize_text
+from app.crawler.utils import normalize_markdown, normalize_text
 
 # Tags that never carry agenda document content.
 _ALWAYS_REMOVE_TAGS = (
@@ -519,7 +525,40 @@ def extract_text_from_soup(root: Tag | BeautifulSoup) -> str:
     return normalize_text(raw_text)
 
 
+def extract_markdown_from_soup(root: Tag | BeautifulSoup) -> str:
+    """Convert a cleaned BeautifulSoup node into normalized ATX Markdown."""
+    converter = MarkdownConverter(
+        heading_style="ATX",
+        bullets="-",
+        escape_asterisks=False,
+        escape_underscores=False,
+    )
+    raw_markdown = converter.convert_soup(root)
+    return normalize_markdown(raw_markdown)
+
+
 def extract_html_text(html: str | bytes, parser: str = "lxml") -> str:
     """Clean an HTML agenda document and return its normalized plain text."""
     cleaned_root = clean_html(html, parser=parser)
     return extract_text_from_soup(cleaned_root)
+
+
+def extract_html_content(html: str | bytes, parser: str = "lxml") -> tuple[str, str]:
+    """Clean an HTML document once and return ``(plain_text, content_markdown)``."""
+    cleaned_root = clean_html(html, parser=parser)
+    # Extract plain text first so any converter inspection cannot affect offsets.
+    plain_text = extract_text_from_soup(cleaned_root)
+    markdown = extract_markdown_from_soup(cleaned_root)
+    return plain_text, markdown
+
+
+def extract_pdf_content(pdf_bytes: bytes, *, use_ocr: bool = False) -> tuple[str, str]:
+    """Extract PDF layout once with PyMuPDF and return ``(plain_text, content_markdown)``."""
+    with pymupdf.open(stream=pdf_bytes, filetype="pdf") as doc:
+        parsed = pymupdf4llm.helpers.document_layout.parse_document(
+            doc,
+            use_ocr=use_ocr,
+        )
+        markdown = normalize_markdown(parsed.to_markdown(header=False, footer=False))
+        plain_text = normalize_text(parsed.to_text(header=False, footer=False))
+        return plain_text, markdown

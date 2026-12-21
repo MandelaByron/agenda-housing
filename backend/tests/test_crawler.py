@@ -6,15 +6,22 @@ import importlib.util
 from datetime import date
 from pathlib import Path
 
+import pymupdf
 import pytest
 from pydantic import ValidationError
-from scrapy.http import HtmlResponse
+from scrapy.http import HtmlResponse, Response
 
-from app.crawler.extractors import clean_html, extract_html_text
+from app.crawler.extractors import (
+    clean_html,
+    extract_html_content,
+    extract_html_text,
+    extract_pdf_content,
+)
 from app.crawler.items import CrawlerItem, MatchedKeyword
 from app.crawler.utils import (
     contains_target_word,
     find_keyword_matches,
+    normalize_markdown,
     normalize_text,
     parse_meeting_date,
 )
@@ -48,6 +55,11 @@ class TestCrawlerModels:
             document_url=" https://example.com/agenda.html ",
             document_type="html",
             text=text,
+            content_markdown=(
+                "# TOWN COUNCIL REGULAR MEETING\n\n"
+                "## CONSENT CALENDAR\n\n"
+                "Consideration of affordable housing proposals."
+            ),
             matched_keywords=[
                 MatchedKeyword(
                     keyword="affordable housing",
@@ -56,7 +68,6 @@ class TestCrawlerModels:
                     end=end,
                 )
             ],
-            page_number=None,
         )
 
         assert item.source_key == "agenda-center-woodside"
@@ -66,9 +77,12 @@ class TestCrawlerModels:
         assert item.meeting_date == date(2026, 6, 23)
         # Paragraph breaks in text must be preserved so offsets stay accurate.
         assert "\n\n" in item.text
+        assert item.content_markdown is not None
+        assert item.content_markdown.startswith("# TOWN COUNCIL")
 
         dumped = item.model_dump(mode="json")
         assert dumped["meeting_date"] == "2026-06-23"
+        assert dumped["content_markdown"] == item.content_markdown
         assert dumped["matched_keywords"] == [
             {
                 "keyword": "affordable housing",
@@ -77,7 +91,6 @@ class TestCrawlerModels:
                 "end": end,
             }
         ]
-        assert dumped["page_number"] is None
 
     def test_matched_keywords_default_not_shared(self) -> None:
         kwargs = {
@@ -137,18 +150,7 @@ class TestCrawlerModels:
                 ],
             )
 
-    def test_rejects_extra_fields_and_invalid_page_number(self) -> None:
-        with pytest.raises(ValidationError):
-            CrawlerItem(
-                source_key="test",
-                city="Woodside",
-                meeting_title="Regular Meeting",
-                document_url="https://example.com/a.pdf",
-                document_type="pdf",
-                text="Agenda body",
-                page_number=0,
-            )
-
+    def test_rejects_extra_fields(self) -> None:
         with pytest.raises(ValidationError):
             CrawlerItem(
                 source_key="test",
@@ -168,6 +170,10 @@ class TestNormalizationAndDates:
         once = normalize_text(raw)
         assert once == expected
         assert normalize_text(once) == expected
+
+    def test_normalize_markdown_preserves_indentation(self) -> None:
+        raw = "# Title  \r\n\r\n\r\n- Item\u00a01\u200b  \n  - Nested item  \n\n\n\nEnd.  "
+        assert normalize_markdown(raw) == "# Title\n\n- Item 1\n  - Nested item\n\nEnd."
 
     def test_parse_meeting_date(self) -> None:
         assert parse_meeting_date("June 23, 2026") == date(2026, 6, 23)
@@ -371,6 +377,119 @@ class TestHtmlExtraction:
             "Recreation Committee"
         )
 
+    def test_extract_html_content_returns_plain_text_and_markdown(self) -> None:
+        html = """
+        <html>
+          <body>
+            <nav><a href="/">Home</a></nav>
+            <main>
+              <h1>Town Council Regular Meeting</h1>
+              <p>Resolution 2026-____: <strong>Affordable Housing</strong> update.</p>
+              <ul><li>Attachment A</li></ul>
+              <table>
+                <tr><th>Item</th><th>Topic</th></tr>
+                <tr><td>1</td><td>Housing Element</td></tr>
+              </table>
+            </main>
+          </body>
+        </html>
+        """
+        plain_text, markdown = extract_html_content(html)
+
+        assert "Home" not in plain_text
+        assert "Home" not in markdown
+        assert "# Town Council Regular Meeting" in markdown
+        assert "2026-____" in markdown
+        assert "**Affordable Housing**" in markdown
+        assert "- Attachment A" in markdown
+        assert "| Item | Topic |" in markdown
+
+        # Offsets match plain text, not Markdown markup.
+        matches = find_keyword_matches(plain_text)
+        assert matches
+        for match in matches:
+            assert plain_text[match.start : match.end] == match.matched_text
+
+
+def _build_sample_pdf_bytes() -> bytes:
+    doc = pymupdf.open()
+    for page_idx in range(3):
+        page = doc.new_page(width=612, height=792)
+        # Repeated running header & footer across all 3 pages.
+        page.insert_text((72, 40), "TOWN OF WOODSIDE AGENDA", fontsize=9, fontname="helv")
+        page.insert_text((72, 760), f"Page {page_idx + 1} of 3", fontsize=9, fontname="helv")
+
+        if page_idx == 0:
+            page.insert_text(
+                (72, 100), "TOWN COUNCIL REGULAR MEETING", fontsize=18, fontname="hebo"
+            )
+            page.insert_text((72, 140), "CONSENT CALENDAR", fontsize=14, fontname="hebo")
+            page.insert_text(
+                (72, 175),
+                "Consideration of Affordable Housing proposals and low-",
+                fontsize=11,
+                fontname="helv",
+            )
+            page.insert_text(
+                (72, 190),
+                "income housing updates.",
+                fontsize=11,
+                fontname="helv",
+            )
+            page.insert_text((72, 225), "• Attachment A", fontsize=11, fontname="helv")
+            page.insert_text((72, 240), "• Attachment B", fontsize=11, fontname="helv")
+        elif page_idx == 1:
+            page.insert_text((72, 110), "PUBLIC HEARING", fontsize=14, fontname="hebo")
+            page.insert_text(
+                (72, 145),
+                "Review of Housing Element compliance report.",
+                fontsize=11,
+                fontname="helv",
+            )
+        else:
+            page.insert_text(
+                (72, 110),
+                "Routine parks resurfacing discussion.",
+                fontsize=11,
+                fontname="helv",
+            )
+
+    pdf_bytes = doc.tobytes()
+    doc.close()
+    return pdf_bytes
+
+
+class TestPdfExtraction:
+    def test_extract_pdf_content_builds_text_and_markdown(self) -> None:
+        pdf_bytes = _build_sample_pdf_bytes()
+        plain_text, markdown = extract_pdf_content(pdf_bytes)
+
+        # Running headers/footers stripped on 3-page PDF.
+        assert "TOWN OF WOODSIDE AGENDA" not in plain_text
+        assert "Page 1 of 3" not in plain_text
+        assert "TOWN OF WOODSIDE AGENDA" not in markdown
+        assert "Page 2 of 3" not in markdown
+
+        # Markdown structure preserved.
+        assert "# TOWN COUNCIL REGULAR MEETING" in markdown
+        assert "## CONSENT CALENDAR" in markdown
+        assert "## PUBLIC HEARING" in markdown
+        assert "- Attachment A\n- Attachment B" in markdown
+
+        # Hyphenated line wrap rejoined without breaking compound term.
+        assert "low-income housing updates." in plain_text
+        assert "low-income housing updates." in markdown
+
+        # Plain text has no Markdown heading markers and exact keyword offsets.
+        assert "# TOWN COUNCIL" not in plain_text
+        matches = find_keyword_matches(plain_text)
+        found = [m.keyword for m in matches]
+        assert "Affordable Housing" in found
+        assert "Low-Income Housing" in found
+        assert "Housing Element" in found
+        for match in matches:
+            assert plain_text[match.start : match.end] == match.matched_text
+
 
 class TestAgendaCenterSpider:
     def test_parse_extracts_metadata_and_python_date(self) -> None:
@@ -456,7 +575,8 @@ class TestAgendaCenterSpider:
         assert item.source_key == "agenda-center-woodside"
         assert item.document_type == "html"
         assert item.meeting_date == date(2026, 6, 23)
-        assert item.page_number is None
+        assert item.content_markdown is not None
+        assert "# TOWN COUNCIL REGULAR MEETING" in item.content_markdown
         # Non-matching agenda content is preserved.
         assert "Approval of minutes from prior meeting." in item.text
         assert "Home" not in item.text
@@ -465,6 +585,36 @@ class TestAgendaCenterSpider:
             ("Affordable Housing", "Affordable Housing"),
             ("Housing Element", "Housing Element"),
         ]
+        for match in item.matched_keywords:
+            assert item.text[match.start : match.end] == match.matched_text
+
+    def test_parse_pdf_data_returns_full_text_markdown_and_matches(self) -> None:
+        spider_cls = _load_agenda_center_spider_cls()
+        spider = spider_cls()
+
+        response = Response(
+            url="https://www.woodsideca.gov/AgendaCenter/ViewFile/Agenda/_01272026-593",
+            body=_build_sample_pdf_bytes(),
+            meta={
+                "items": {
+                    "source_key": "agenda-center-woodside",
+                    "city": "Woodside, CA",
+                    "title": "Town Council Special Meeting",
+                    "date": date(2026, 1, 27),
+                }
+            },
+        )
+
+        items = list(spider.parse_pdf_data(response))
+        assert len(items) == 1
+        item = items[0]
+        assert isinstance(item, CrawlerItem)
+        assert item.document_type == "pdf"
+        assert item.meeting_date == date(2026, 1, 27)
+        assert item.content_markdown is not None
+        assert "# TOWN COUNCIL REGULAR MEETING" in item.content_markdown
+        assert "Routine parks resurfacing discussion." in item.text
+        assert any(m.keyword == "Affordable Housing" for m in item.matched_keywords)
         for match in item.matched_keywords:
             assert item.text[match.start : match.end] == match.matched_text
 
