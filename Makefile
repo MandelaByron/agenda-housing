@@ -201,6 +201,12 @@ run-prod:
 routes:
 	uv run --directory backend agenda_rest_api server routes
 
+# Import Scrapy JSON output directly into PostgreSQL
+ingest-json:
+	@test -n "$(FILE)" || (echo "Usage: make ingest-json FILE=backend/data/agenda-center.json SOURCE_KEY=agenda-center-woodside" && exit 1)
+	@test -n "$(SOURCE_KEY)" || (echo "SOURCE_KEY is required" && exit 1)
+	uv run --directory backend agenda_rest_api cmd ingest-json --file "$(FILE)" --source-key "$(SOURCE_KEY)" $(if $(SCRAPE_RUN_ID),--scrape-run-id "$(SCRAPE_RUN_ID)",) $(if $(DRY_RUN),--dry-run,)
+
 # === Users ===
 create-admin:
 	@echo "Creating admin user..."
