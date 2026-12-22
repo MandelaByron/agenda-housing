@@ -4,8 +4,6 @@
 from app.schemas.token import Token, TokenPayload
 from app.schemas.user import UserCreate, UserRead, UserUpdate
 
-from app.schemas.session import SessionRead, SessionListResponse, LogoutAllResponse
-
 __all__ = [
     "UserCreate",
     "UserRead",

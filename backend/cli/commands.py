@@ -12,10 +12,10 @@ from tabulate import tabulate
 from app.commands import register_commands
 from app.main import app
 from app.core.exceptions import AlreadyExistsError, NotFoundError
-from app.db.models.user import UserRole
+#from app.db.models.user import UserRole
 from app.db.session import async_session_maker
 from app.schemas.user import UserCreate
-from app.services.user import UserService
+#from app.services.user import UserService
 
 
 @click.group()
@@ -119,112 +119,112 @@ def user_cli():
     pass
 
 
-@user_cli.command("create")
-@click.option("--email", prompt=True, help="User email")
-@click.option(
-    "--password", prompt=True, hide_input=True, confirmation_prompt=True, help="User password"
-)
-@click.option("--role", type=click.Choice(["user", "admin"]), default="user", help="User role")
-@click.option("--superuser", is_flag=True, default=False, help="Create as superuser")
-def user_create(email: str, password: str, role: str, superuser: bool):
-    """Create a new user."""
+# @user_cli.command("create")
+# @click.option("--email", prompt=True, help="User email")
+# @click.option(
+#     "--password", prompt=True, hide_input=True, confirmation_prompt=True, help="User password"
+# )
+# @click.option("--role", type=click.Choice(["user", "admin"]), default="user", help="User role")
+# @click.option("--superuser", is_flag=True, default=False, help="Create as superuser")
+# def user_create(email: str, password: str, role: str, superuser: bool):
+#     """Create a new user."""
 
-    async def _create():
-        async with async_session_maker() as session:
-            user_service = UserService(session)
-            try:
-                user_in = UserCreate(email=email, password=password, role=UserRole(role))
-                user = await user_service.register(user_in)
+#     async def _create():
+#         async with async_session_maker() as session:
+#             user_service = UserService(session)
+#             try:
+#                 user_in = UserCreate(email=email, password=password, role=UserRole(role))
+#                 user = await user_service.register(user_in)
 
-                if superuser:
-                    user.role = UserRole.ADMIN.value
-                    session.add(user)
+#                 if superuser:
+#                     user.role = UserRole.ADMIN.value
+#                     session.add(user)
 
-                await session.commit()
-                return user
-            except AlreadyExistsError:
-                click.secho(f"User already exists: {email}", fg="red")
-                return None
+#                 await session.commit()
+#                 return user
+#             except AlreadyExistsError:
+#                 click.secho(f"User already exists: {email}", fg="red")
+#                 return None
 
-    user = asyncio.run(_create())
-    if user:
-        click.secho(f"User created: {user.email} (role: {user.role})", fg="green")
-
-
-@user_cli.command("create-admin")
-@click.option("--email", prompt=True, help="Admin email")
-@click.option(
-    "--password", prompt=True, hide_input=True, confirmation_prompt=True, help="Admin password"
-)
-def user_create_admin(email: str, password: str):
-    """Create an admin user.
-
-    This is a shortcut for creating a user with admin role and superuser privileges.
-    Use this to create the initial admin account after setting up the database.
-    """
-
-    async def _create():
-        async with async_session_maker() as session:
-            user_service = UserService(session)
-            try:
-                user_in = UserCreate(email=email, password=password, role=UserRole.ADMIN)
-                user = await user_service.register(user_in)
-
-                session.add(user)
-
-                await session.commit()
-                return user
-            except AlreadyExistsError:
-                click.secho(f"User already exists: {email}", fg="red")
-                return None
-
-    user = asyncio.run(_create())
-    if user:
-        click.secho(f"Admin user created: {user.email}", fg="green")
-        click.echo("This user has admin role and superuser privileges.")
+#     user = asyncio.run(_create())
+#     if user:
+#         click.secho(f"User created: {user.email} (role: {user.role})", fg="green")
 
 
-@user_cli.command("set-role")
-@click.argument("email")
-@click.option("--role", type=click.Choice(["user", "admin"]), required=True, help="New role")
-def user_set_role(email: str, role: str):
-    """Change a user's role."""
+# @user_cli.command("create-admin")
+# @click.option("--email", prompt=True, help="Admin email")
+# @click.option(
+#     "--password", prompt=True, hide_input=True, confirmation_prompt=True, help="Admin password"
+# )
+# def user_create_admin(email: str, password: str):
+#     """Create an admin user.
 
-    async def _update():
-        async with async_session_maker() as session:
-            user_service = UserService(session)
-            try:
-                user = await user_service.get_by_email(email)
-                user.role = UserRole(role).value
-                session.add(user)
-                await session.commit()
-                return user
-            except NotFoundError:
-                click.secho(f"User not found: {email}", fg="red")
-                return None
+#     This is a shortcut for creating a user with admin role and superuser privileges.
+#     Use this to create the initial admin account after setting up the database.
+#     """
 
-    user = asyncio.run(_update())
-    if user:
-        click.secho(f"User {email} role updated to: {role}", fg="green")
+#     async def _create():
+#         async with async_session_maker() as session:
+#             user_service = UserService(session)
+#             try:
+#                 user_in = UserCreate(email=email, password=password, role=UserRole.ADMIN)
+#                 user = await user_service.register(user_in)
+
+#                 session.add(user)
+
+#                 await session.commit()
+#                 return user
+#             except AlreadyExistsError:
+#                 click.secho(f"User already exists: {email}", fg="red")
+#                 return None
+
+#     user = asyncio.run(_create())
+#     if user:
+#         click.secho(f"Admin user created: {user.email}", fg="green")
+#         click.echo("This user has admin role and superuser privileges.")
 
 
-@user_cli.command("list")
-def user_list():
-    """List all users."""
+# @user_cli.command("set-role")
+# @click.argument("email")
+# @click.option("--role", type=click.Choice(["user", "admin"]), required=True, help="New role")
+# def user_set_role(email: str, role: str):
+#     """Change a user's role."""
 
-    async def _list():
-        async with async_session_maker() as session:
-            user_service = UserService(session)
-            return await user_service.get_multi()
+#     async def _update():
+#         async with async_session_maker() as session:
+#             user_service = UserService(session)
+#             try:
+#                 user = await user_service.get_by_email(email)
+#                 user.role = UserRole(role).value
+#                 session.add(user)
+#                 await session.commit()
+#                 return user
+#             except NotFoundError:
+#                 click.secho(f"User not found: {email}", fg="red")
+#                 return None
 
-    users = asyncio.run(_list())
+#     user = asyncio.run(_update())
+#     if user:
+#         click.secho(f"User {email} role updated to: {role}", fg="green")
 
-    if not users:
-        click.echo("No users found.")
-        return
 
-    table = [[u.id, u.email, u.role, u.is_active] for u in users]
-    click.echo(tabulate(table, headers=["ID", "Email", "Role", "Active", "Superuser"]))
+# @user_cli.command("list")
+# def user_list():
+#     """List all users."""
+
+#     async def _list():
+#         async with async_session_maker() as session:
+#             user_service = UserService(session)
+#             return await user_service.get_multi()
+
+#     users = asyncio.run(_list())
+
+#     if not users:
+#         click.echo("No users found.")
+#         return
+
+#     table = [[u.id, u.email, u.role, u.is_active] for u in users]
+#     click.echo(tabulate(table, headers=["ID", "Email", "Role", "Active", "Superuser"]))
 
 
 @cli.group("cmd")

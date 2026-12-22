@@ -268,15 +268,3 @@ async def verify_api_key(
 
 ValidAPIKey = Annotated[str, Depends(verify_api_key)]
 
-
-
-from app.services.admin import AdminService
-
-
-def get_admin_service(db: DBSession) -> AdminService:
-    """Create AdminService instance — used by admin REST routes (always
-    available, independent of the optional SQLAdmin UI)."""
-    return AdminService(db)
-
-
-AdminSvc = Annotated[AdminService, Depends(get_admin_service)]
