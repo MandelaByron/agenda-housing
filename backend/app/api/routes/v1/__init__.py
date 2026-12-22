@@ -6,9 +6,11 @@ from fastapi import APIRouter
 from app.api.routes.v1 import health
 from app.api.routes.v1 import ingestion
 from app.api.routes.v1 import keywords
+from app.api.routes.v1 import sources
 
 v1_router = APIRouter()
 
 v1_router.include_router(health.router, tags=["health"])
 v1_router.include_router(ingestion.router, prefix="/ingestion", tags=["ingestion"])
 v1_router.include_router(keywords.router, prefix="/keywords", tags=["keywords"])
+v1_router.include_router(sources.router, prefix="/sources", tags=["sources"])
