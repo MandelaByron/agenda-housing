@@ -40,11 +40,11 @@ class agendaCenterSpider(scrapy.Spider):
         start_date = datetime.now().replace(month=1, day=1).strftime("%m/%d/%Y")
 
         base_urls = [
-            #'https://www.campbellca.gov/AgendaCenter/Search/?term=&CIDs=10',
+            'https://www.campbellca.gov/AgendaCenter/Search/?term=&CIDs=10',
             'https://www.woodsideca.gov/AgendaCenter/Search/?term=&CIDs=2',
-            #'https://www.hillsborough.net/AgendaCenter/Search/?term=&CIDs=3',
-            #'https://www.sanbruno.ca.gov/AgendaCenter/Search/?term=&CIDs=17',
-            #'https://www.saratoga.ca.us/AgendaCenter/Search/?term=&CIDs=13',
+            'https://www.hillsborough.net/AgendaCenter/Search/?term=&CIDs=3',
+            'https://www.sanbruno.ca.gov/AgendaCenter/Search/?term=&CIDs=17',
+            'https://www.saratoga.ca.us/AgendaCenter/Search/?term=&CIDs=13',
         ]
 
         for base_url in base_urls:

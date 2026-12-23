@@ -14,13 +14,13 @@ class AgendaDocumentRepository:
     def __init__(self, db: AsyncSession) -> None:
         self.db = db
 
-    async def list(self, *, page: int, page_size: int, search: str | None, source_id: UUID | None, meeting_date_from, meeting_date_to):
+    async def list(self, *, page: int, page_size: int, search: str | None, source_key: str | None, meeting_date_from, meeting_date_to):
         query = select(AgendaItem)
         if search:
             pattern = f"%{search}%"
             query = query.where(or_(AgendaItem.title.ilike(pattern), AgendaItem.extracted_text.ilike(pattern)))
-        if source_id:
-            query = query.where(AgendaItem.source_id == source_id)
+        if source_key:
+            query = query.where(AgendaItem.source_key == source_key)
         if meeting_date_from:
             query = query.where(AgendaItem.meeting_date >= meeting_date_from)
         if meeting_date_to:

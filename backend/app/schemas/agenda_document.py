@@ -8,7 +8,8 @@ from app.schemas.base import BaseSchema
 
 class AgendaDocumentListItem(BaseSchema):
     id: UUID
-    source_id: UUID
+    source_key: str
+    city: str
     title: str
     source_url: str
     meeting_date: date | None

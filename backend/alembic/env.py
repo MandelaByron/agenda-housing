@@ -11,7 +11,6 @@ from app.core.config import settings
 
 # Import all models here to ensure they are registered with metadata
 from app.db.models.agenda import AgendaItem
-from app.db.models.source import ScrapeSource
 from app.db.models.keyword import Keyword
 from app.db.models.scrape_run import ScrapeRun
 from app.db.models.word_match import KeywordMatch

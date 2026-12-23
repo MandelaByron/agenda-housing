@@ -9,7 +9,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.db.models.agenda import AgendaItem
 from app.db.models.keyword import Keyword
 from app.db.models.scrape_run import ScrapeRun
-from app.db.models.source import ScrapeSource
 from app.db.models.word_match import KeywordMatch
 
 
@@ -17,14 +16,11 @@ class IngestionRepository:
     def __init__(self, db: AsyncSession) -> None:
         self.db = db
 
-    async def source_by_key(self, key: str) -> ScrapeSource | None:
-        return (await self.db.execute(select(ScrapeSource).where(ScrapeSource.scraper_key == key))).scalars().first()
-
     async def run(self, run_id: UUID) -> ScrapeRun | None:
         return await self.db.get(ScrapeRun, run_id)
 
-    async def document(self, source_id: UUID, url: str) -> AgendaItem | None:
-        return (await self.db.execute(select(AgendaItem).where(AgendaItem.source_id == source_id, AgendaItem.source_url == url))).scalars().first()
+    async def document(self, source_key: str, url: str) -> AgendaItem | None:
+        return (await self.db.execute(select(AgendaItem).where(AgendaItem.source_key == source_key, AgendaItem.source_url == url))).scalars().first()
 
     async def active_keywords(self) -> list[Keyword]:
         return list((await self.db.execute(select(Keyword).where(Keyword.is_active.is_(True)))).scalars().all())
