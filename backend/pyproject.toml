@@ -42,6 +42,7 @@ dependencies = [
     "pymupdf>=2.3",
     "structlog>=26.1.0",
     "markdownify>=1.2.4",
+    "playwright>=1.66.1",
 ]
 
 # PEP 735 dependency group — installed by `uv sync` / `uv sync --dev` and

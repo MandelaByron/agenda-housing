@@ -32,6 +32,7 @@ class GranicusSpider(scrapy.Spider):
         #NEW
         "https://lafayette.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas"
         "https://oakley.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas"
+        #"https://emeryville.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas"
     ]
 
     custom_settings = {
