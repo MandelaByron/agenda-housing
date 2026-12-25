@@ -59,6 +59,7 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  ...(process.env.HOUSING_DEMO === "1" ? { devIndicators: false as const } : {}),
   output: "standalone",
   pageExtensions: ["ts", "tsx", "mdx"],
 
@@ -82,14 +83,6 @@ const nextConfig: NextConfig = {
     ];
   },
 
-  // Environment variables available on the server side only
-  serverRuntimeConfig: {
-    apiUrl: process.env.BACKEND_URL || "http://localhost:8000",
-  },
 
-  // Environment variables available on both server and client
-  publicRuntimeConfig: {
-    appName: "agenda_rest_api",
-  },
 };
 export default withAnalyzer(withNextIntl(withMDX(nextConfig)));

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import {
   Download,
   Lock,
@@ -154,6 +155,7 @@ export async function generateMetadata({
 }
 
 export default async function HomePage() {
+  if (process.env.HOUSING_DEMO === "1") redirect("/housing");
   const t = await getTranslations("marketing.landing");
   const tNav = await getTranslations("marketing");
 
