@@ -31,6 +31,7 @@ class CivicClerkSpider(scrapy.Spider):
         "https://elcerritoca.api.civicclerk.com/v1/Events/",
         "https://claytonca.api.civicclerk.com/v1/Events/",
         "https://brisbaneca.api.civicclerk.com/v1/Events/",
+        "https://losaltosca.api.civicclerk.com/v1/Events/"
     ]
 
     custom_settings = {
@@ -59,25 +60,33 @@ class CivicClerkSpider(scrapy.Spider):
             yield scrapy.Request(
                 url=f"{base_url}?{urlencode(params)}",
                 callback=self.parse,
-                meta={"city": self._city_from_url(base_url)},
+                meta={},
             )
-
-    @staticmethod
-    def _city_from_url(url: str) -> str:
-        subdomain = urlparse(url).netloc.split(".")[0]
-        city_name = re.sub(r"ca$", "", subdomain, flags=re.IGNORECASE)
-        city_name = re.sub(r"[-_]", " ", city_name).title()
-        return f"{city_name}, CA"
 
     @staticmethod
     def _source_key(city: str) -> str:
         slug = re.sub(r"[^a-z0-9]+", "-", city.split(",")[0].lower()).strip("-")
         return f"civic-clerk-{slug}"
 
+    @staticmethod
+    def _city_from_url(url: str) -> str:
+        """Fallback city label from the CivicClerk API host."""
+        subdomain = (urlparse(url).hostname or "").split(".")[0]
+        city_name = re.sub(r"ca$", "", subdomain, flags=re.IGNORECASE)
+        city_name = re.sub(r"[-_]", " ", city_name).title()
+        return f"{city_name}, CA" if city_name else "Unknown"
+
     def parse(self, response):
         data = response.json()
-        city = response.meta["city"]
         for event in data.get("value", []):
+            location = event.get("eventLocation") or {}
+            city_name = (location.get("city") or "").strip()
+            state = (location.get("state") or "").strip()
+            if not city_name:
+                city = self._city_from_url(response.url)
+                log.warning("civic_clerk_city_fallback_to_url", event_id=event.get("id"), city=city)
+            else:
+                city = f"{city_name}, {state}" if state else city_name
             published_files = event.get("publishedFiles") or []
             agenda_file = next(
                 (file for file in published_files if file.get("type", "").casefold() == "agenda"),
@@ -104,7 +113,7 @@ class CivicClerkSpider(scrapy.Spider):
 
         next_link = data.get("@odata.nextLink")
         if next_link:
-            yield scrapy.Request(next_link, callback=self.parse, meta={"city": city})
+            yield scrapy.Request(next_link, callback=self.parse)
 
     def parse_agenda_pdf(self, response):
         try:

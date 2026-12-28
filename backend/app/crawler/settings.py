@@ -14,7 +14,7 @@ USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Ge
 ROBOTSTXT_OBEY = False
 
 # Concurrency and throttling settings
-CONCURRENT_REQUESTS = 64
+CONCURRENT_REQUESTS = 16
 #CONCURRENT_REQUESTS_PER_DOMAIN = 1
 #DOWNLOAD_DELAY = 1
 
