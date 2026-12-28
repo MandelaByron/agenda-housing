@@ -33,7 +33,7 @@ _ALWAYS_REMOVE_TAGS = (
     "head",
     "meta",
     "link",
-    "form",
+    #"form",
     "button",
     "input",
     "select",
