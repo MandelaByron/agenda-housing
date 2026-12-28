@@ -30,8 +30,9 @@ class GranicusSpider(scrapy.Spider):
         "https://halfmoonbay.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
 
         #NEW
-        "https://lafayette.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas"
-        "https://oakley.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas"
+        "https://lafayette.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
+        "https://oakley.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+        "https://martinez.granicus.com/ViewPublisherRSS.php?view_id=9&mode=agendas"
         #"https://emeryville.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas"
     ]
 

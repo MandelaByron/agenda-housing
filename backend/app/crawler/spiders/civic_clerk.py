@@ -31,7 +31,9 @@ class CivicClerkSpider(scrapy.Spider):
         "https://elcerritoca.api.civicclerk.com/v1/Events/",
         "https://claytonca.api.civicclerk.com/v1/Events/",
         "https://brisbaneca.api.civicclerk.com/v1/Events/",
-        "https://losaltosca.api.civicclerk.com/v1/Events/"
+        "https://losaltosca.api.civicclerk.com/v1/Events/",
+        "https://pinoleca.api.civicclerk.com/v1/Events/",
+        "https://pittsburgca.api.civicclerk.com/v1/Events/"
     ]
 
     custom_settings = {
