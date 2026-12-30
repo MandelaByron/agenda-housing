@@ -14,7 +14,7 @@ class AgendaDocumentRepository:
     def __init__(self, db: AsyncSession) -> None:
         self.db = db
 
-    async def list(self, *, page: int, page_size: int, search: str | None, source_key: str | None, meeting_date_from, meeting_date_to):
+    async def list_documents(self, *, page: int, page_size: int, search: str | None, source_key: str | None, meeting_date_from, meeting_date_to):
         query = select(AgendaItem)
         if search:
             pattern = f"%{search}%"

@@ -12,7 +12,7 @@ class KeywordRepository:
     def __init__(self, db: AsyncSession) -> None:
         self.db = db
 
-    async def list(self, skip: int = 0, limit: int = 100) -> tuple[list[Keyword], int]:
+    async def list_keywords(self, skip: int = 0, limit: int = 100) -> tuple[list[Keyword], int]:
         total = int((await self.db.execute(select(func.count(Keyword.id)))).scalar_one())
         rows = (await self.db.execute(select(Keyword).order_by(Keyword.phrase).offset(skip).limit(limit))).scalars().all()
         return list(rows), total

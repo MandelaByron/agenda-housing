@@ -13,7 +13,7 @@ router = APIRouter()
 
 @router.get("", response_model=KeywordList)
 async def list_keywords(db: DBSession, skip: int = Query(0, ge=0), limit: int = Query(100, ge=1, le=500)) -> KeywordList:
-    items, total = await KeywordService(db).list(skip, limit)
+    items, total = await KeywordService(db).list_keywords(skip, limit)
     return KeywordList(items=[KeywordRead.model_validate(item) for item in items], total=total)
 
 

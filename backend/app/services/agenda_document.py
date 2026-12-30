@@ -14,8 +14,8 @@ class AgendaDocumentService:
         self.db = db
         self.repo = AgendaDocumentRepository(db)
 
-    async def list(self, **filters):
-        return await self.repo.list(**filters)
+    async def list_documents(self, **filters):
+        return await self.repo.list_documents(**filters)
 
     async def get(self, document_id: UUID):
         document = await self.repo.get(document_id)

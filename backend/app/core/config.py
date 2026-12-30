@@ -172,3 +172,4 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+print(settings.API_V1_STR)

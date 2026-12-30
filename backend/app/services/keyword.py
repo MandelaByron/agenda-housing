@@ -1,5 +1,7 @@
 """Business logic for managing matching keywords."""
 
+from __future__ import annotations
+
 from typing import Any
 from uuid import UUID
 
@@ -13,8 +15,8 @@ class KeywordService:
     def __init__(self, db: Any) -> None:
         self.repo = KeywordRepository(db)
 
-    async def list(self, skip: int = 0, limit: int = 100):
-        return await self.repo.list(skip, limit)
+    async def list_keywords(self, skip: int = 0, limit: int = 100):
+        return await self.repo.list_keywords(skip, limit)
 
     async def get(self, keyword_id: UUID) -> Keyword:
         keyword = await self.repo.get(keyword_id)

@@ -35,8 +35,6 @@ dev:
 		docker compose -f docker-compose.dev.yml $(COMPOSE_DEV_PROFILES) up -d; \
 	fi
 	$(call _wait_for_db,docker-compose.dev.yml)
-	@echo "▶ Applying migrations…"
-	docker compose -f docker-compose.dev.yml exec -T app agenda_rest_api db upgrade
 	@echo ""
 	@echo "🚀 Dev stack ready:"
 	@echo "   API:      http://localhost:8000"

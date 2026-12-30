@@ -30,7 +30,7 @@ async def list_documents(
     meeting_date_from: date | None = None,
     meeting_date_to: date | None = None,
 ) -> AgendaDocumentList:
-    items, total = await AgendaDocumentService(db).list(page=page, page_size=page_size, search=search, source_key=source_key, meeting_date_from=meeting_date_from, meeting_date_to=meeting_date_to)
+    items, total = await AgendaDocumentService(db).list_documents(page=page, page_size=page_size, search=search, source_key=source_key, meeting_date_from=meeting_date_from, meeting_date_to=meeting_date_to)
     return AgendaDocumentList(items=[AgendaDocumentListItem.model_validate(item) for item in items], total=total, page=page, page_size=page_size)
 
 
