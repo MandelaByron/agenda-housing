@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 #
-# docqa zero-downtime deploy.
+# agenda-tracker zero-downtime deploy.
 #
 #   ./scripts/deploy.sh <image-tag>
 #   ./scripts/deploy.sh 3f2a9c1...        # normal deploy (git SHA)
 #   ./scripts/deploy.sh <previous-sha>    # rollback
 #
 # How the swap works: Traefik's Docker provider groups every container sharing
-# the same `traefik.http.services.docqa-app.*` labels into one load-balanced
+# the same `traefik.http.services.agenda-tracker-api.*` labels into one load-balanced
 # service. So we start a SECOND app container on the new image alongside the
 # old one, wait for its healthcheck, let Traefik pick it up, then drain and
 # remove the old one. At no point are there zero healthy servers.
@@ -24,7 +24,7 @@ if [[ -z "${IMAGE_TAG}" ]]; then
 fi
 export IMAGE_TAG
 
-PROJECT="${PROJECT:-docqa}"
+PROJECT="${PROJECT:-agenda-tracker}"
 ENV_FILE="${ENV_FILE:-backend/.env}"
 COMPOSE_FILE="${COMPOSE_FILE:-docker-compose.prod.yml}"
 HEALTH_TIMEOUT="${HEALTH_TIMEOUT:-180}"   # seconds to wait for the new container
@@ -32,7 +32,7 @@ DRAIN_SECONDS="${DRAIN_SECONDS:-10}"      # grace for Traefik to register the ne
 STOP_TIMEOUT="${STOP_TIMEOUT:-30}"        # SIGTERM -> SIGKILL window for the old container
 RUN_MIGRATIONS="${RUN_MIGRATIONS:-1}"
 
-IMAGE_REPO="${IMAGE_REPO:-ghcr.io/mandelabyron/docqa-backend}"
+IMAGE_REPO="${IMAGE_REPO:-ghcr.io/mandelabyron/agenda-tracker-backend}"
 
 
 COMPOSE=(docker compose --env-file "${ENV_FILE}" -f "${COMPOSE_FILE}")
@@ -137,11 +137,11 @@ if (( ${#OLD[@]} > 0 )); then
   done
 fi
 
-# --- 5. worker ---------------------------------------------------------------
-# Taskiq is queue-backed, so a short worker gap is safe — unacked tasks stay in
-# Redis. stop_grace_period lets in-flight ingestion finish first.
-echo "▶ Recreating taskiq worker…"
-"${COMPOSE[@]}" up -d --no-deps --force-recreate taskiq_worker
+# --- 5. Prefect runner -------------------------------------------------------
+# Refresh the runner to the same image version as the app. Prefect server state
+# is persisted separately, and the runner reconnects after it is recreated.
+echo "▶ Recreating Prefect runner…"
+"${COMPOSE[@]}" up -d --no-deps --force-recreate agenda-tracker-prefect-runner
 
 echo "▶ Removing superseded images…"
 used="$(docker ps -a --format '{{.Image}}' | sort -u)"
