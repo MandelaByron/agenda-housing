@@ -1,168 +1,147 @@
+# Production-like stack for VPS testing by IP.
+# Requires IMAGE_REPO/IMAGE_TAG and Neon/Redis secrets in backend/.env.
+name: agenda-tracker
 
-# Production configuration
-# with Traefik reverse proxy
-#
-# Usage:
-#   1. Fill backend/.env with real production secrets (cp backend/.env.example
-#      backend/.env if it doesn't exist yet). The same file is used for dev and
-#      prod — there is no separate .env.prod.
-#   2. Run: make prod   (or: docker compose --env-file backend/.env -f docker-compose.prod.yml up -d)
-#
-# Prerequisites:
-#   1. Configure backend/.env with DOMAIN and ACME_EMAIL
-#   2. Ensure ports 80 and 443 are available
-#   3. Generate passwords: openssl rand -base64 32
+x-app-env: &app-env
+  DEBUG: "false"
+  ENVIRONMENT: "production"
+  REDIS_HOST: "agenda-tracker-redis"
+  REDIS_PORT: "6379"
+  REDIS_DB: "0"
+  REDIS_PASSWORD: "${REDIS_PASSWORD:?REDIS_PASSWORD is not set — check backend/.env}"
+  PREFECT_API_URL: "http://agenda-tracker-prefect-server:4200/api"
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
 
 services:
-  traefik:
-    image: traefik:v3.2
-    container_name: agenda_rest_api_traefik
-    command:
-      - "--api.dashboard=true"
-      - "--providers.docker=true"
-      - "--providers.docker.exposedbydefault=false"
-      - "--providers.docker.network=traefik-public"
-      - "--entrypoints.web.address=:80"
-      - "--entrypoints.websecure.address=:443"
-      # Redirect HTTP to HTTPS
-      - "--entrypoints.web.http.redirections.entrypoint.to=websecure"
-      - "--entrypoints.web.http.redirections.entrypoint.scheme=https"
-      # Let's Encrypt
-      - "--certificatesresolvers.letsencrypt.acme.httpchallenge=true"
-      - "--certificatesresolvers.letsencrypt.acme.httpchallenge.entrypoint=web"
-      - "--certificatesresolvers.letsencrypt.acme.email=${ACME_EMAIL:-admin@example.com}"
-      - "--certificatesresolvers.letsencrypt.acme.storage=/letsencrypt/acme.json"
-      # Access logs
-      - "--accesslog=true"
-      - "--accesslog.bufferingsize=100"
-    ports:
-      - "80:80"
-      - "443:443"
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock:ro
-      - traefik_letsencrypt:/letsencrypt
-    networks:
-      - traefik-public
-    labels:
-      # Dashboard
-      - "traefik.enable=true"
-      - "traefik.http.routers.agenda_rest_api-traefik.rule=Host(`traefik.${DOMAIN:-localhost}`)"
-      - "traefik.http.routers.agenda_rest_api-traefik.entrypoints=websecure"
-      - "traefik.http.routers.agenda_rest_api-traefik.tls.certresolver=letsencrypt"
-      - "traefik.http.routers.agenda_rest_api-traefik.service=api@internal"
-      - "traefik.http.routers.agenda_rest_api-traefik.middlewares=agenda_rest_api-auth"
-      - "traefik.http.middlewares.agenda_rest_api-auth.basicauth.users=${TRAEFIK_DASHBOARD_AUTH:-admin:$$apr1$$xyz$$hash}"
-      # Security headers middleware
-      - "traefik.http.middlewares.agenda_rest_api-security-headers.headers.stsSeconds=31536000"
-      - "traefik.http.middlewares.agenda_rest_api-security-headers.headers.stsIncludeSubdomains=true"
-      - "traefik.http.middlewares.agenda_rest_api-security-headers.headers.stsPreload=true"
-      - "traefik.http.middlewares.agenda_rest_api-security-headers.headers.contentTypeNosniff=true"
-      - "traefik.http.middlewares.agenda_rest_api-security-headers.headers.browserXssFilter=true"
-      - "traefik.http.middlewares.agenda_rest_api-security-headers.headers.referrerPolicy=strict-origin-when-cross-origin"
-      - "traefik.http.middlewares.agenda_rest_api-security-headers.headers.frameDeny=true"
-    restart: unless-stopped
-    deploy:
-      resources:
-        limits:
-          cpus: '0.5'
-          memory: 256M
-
   app:
-    build:
-      context: ./backend
-      dockerfile: Dockerfile
-    container_name: agenda_rest_api_backend
-    volumes:
-      - media_data:/app/media
+    image: ${IMAGE_REPO:-ghcr.io/mandelabyron/agenda-tracker-backend}:${IMAGE_TAG:-latest}
+    pull_policy: always
+    restart: unless-stopped
+    environment: *app-env
     env_file:
       - ./backend/.env
-    environment:
-      - DEBUG=false
-      - ENVIRONMENT=production
-      - REDIS_HOST=redis
-    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 4
+    command: >-
+      uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 2
+      --timeout-graceful-shutdown 25
+    stop_grace_period: 30s
     networks:
-      - traefik-public
-      - backend-internal
+      - backend
+      - coolify
+    depends_on:
+      agenda-tracker-redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - |
+          import sys, urllib.request
+          try:
+              sys.exit(0 if urllib.request.urlopen("http://127.0.0.1:8000/api/v1/health", timeout=10).status == 200 else 1)
+          except Exception:
+              sys.exit(1)
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+    logging: *logging
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.agenda_rest_api-api.rule=Host(`api.${DOMAIN:-localhost}`)"
-      - "traefik.http.routers.agenda_rest_api-api.entrypoints=websecure"
-      - "traefik.http.routers.agenda_rest_api-api.tls.certresolver=letsencrypt"
-      - "traefik.http.routers.agenda_rest_api-api.middlewares=agenda_rest_api-security-headers@docker"
-      - "traefik.http.services.agenda_rest_api-api.loadbalancer.server.port=8000"
-      - "traefik.docker.network=traefik-public"
-    depends_on:
-      redis:
-        condition: service_healthy
-    restart: unless-stopped
+      - "traefik.docker.network=coolify"
+      - "traefik.http.routers.agenda-tracker-api.rule=Host(`${AGENDA_TRACKER_HOST:-127.0.0.1}`)"
+      - "traefik.http.routers.agenda-tracker-api.entrypoints=http"
+      - "traefik.http.services.agenda-tracker-api.loadbalancer.server.port=8000"
+      - "traefik.http.services.agenda-tracker-api.loadbalancer.healthcheck.path=/api/v1/health"
+      - "traefik.http.services.agenda-tracker-api.loadbalancer.healthcheck.interval=5s"
+      - "traefik.http.services.agenda-tracker-api.loadbalancer.healthcheck.timeout=3s"
+      - "traefik.http.middlewares.agenda-tracker-api-retry.retry.attempts=3"
+      - "traefik.http.middlewares.agenda-tracker-api-retry.retry.initialinterval=100ms"
+      - "traefik.http.routers.agenda-tracker-api.middlewares=agenda-tracker-api-retry"
     deploy:
       resources:
         limits:
-          cpus: '1'
-          memory: 512M
-        reservations:
-          cpus: '0.5'
-          memory: 256M
+          memory: 1G
 
-
-  redis:
+  agenda-tracker-redis:
     image: redis:7-alpine
-    container_name: agenda_rest_api_redis
-    command: redis-server --requirepass ${REDIS_PASSWORD:?REDIS_PASSWORD is required}
-    # NO external ports - only accessible within backend-internal network
+    command:
+      - /bin/sh
+      - -c
+      - redis-server --requirepass "$${REDIS_PASSWORD:?REDIS_PASSWORD variable is not set}"
+    env_file:
+      - ./backend/.env
     volumes:
-      - redis_data:/data
-    networks:
-      - backend-internal
+      - agenda_tracker_redis_data:/data
+    networks: [backend]
     healthcheck:
-      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "ping"]
+      test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" ping | grep -q PONG"]
       interval: 10s
       timeout: 5s
       retries: 5
+      start_period: 10s
     restart: unless-stopped
+    logging: *logging
     deploy:
       resources:
         limits:
-          cpus: '0.5'
+          cpus: "0.5"
           memory: 256M
 
-  frontend:
-    build:
-      context: ./frontend
-      dockerfile: Dockerfile
-    container_name: agenda_rest_api_frontend
+  agenda-tracker-prefect-server:
+    image: prefecthq/prefect:3-latest
+    command: prefect server start --host 0.0.0.0
+    ports:
+      - "4200:4200"
     environment:
-      - NODE_ENV=production
-      - BACKEND_URL=http://app:8000
-      - BACKEND_WS_URL=ws://app:8000
-    networks:
-      - traefik-public
-    labels:
-      - "traefik.enable=true"
-      - "traefik.http.routers.agenda_rest_api-frontend.rule=Host(`${DOMAIN:-localhost}`)"
-      - "traefik.http.routers.agenda_rest_api-frontend.entrypoints=websecure"
-      - "traefik.http.routers.agenda_rest_api-frontend.tls.certresolver=letsencrypt"
-      - "traefik.http.routers.agenda_rest_api-frontend.middlewares=agenda_rest_api-security-headers@docker"
-      - "traefik.http.services.agenda_rest_api-frontend.loadbalancer.server.port=3000"
-      - "traefik.docker.network=traefik-public"
-    depends_on:
-      - app
+      PREFECT_UI_URL: "http://localhost:4200/api"
+      PREFECT_SERVER_API_HOST: "0.0.0.0"
+    volumes:
+      - agenda_tracker_prefect_data:/root/.prefect
+    networks: [backend]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:4200/api/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
     restart: unless-stopped
-    deploy:
-      resources:
-        limits:
-          cpus: '0.5'
-          memory: 256M
+    logging: *logging
+
+  agenda-tracker-prefect-runner:
+    image: ${IMAGE_REPO:-ghcr.io/mandelabyron/agenda-tracker-backend}:${IMAGE_TAG:-latest}
+    pull_policy: always
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment: *app-env
+    command: python -m app.worker.prefect_app
+    networks: [backend]
+    depends_on:
+      app:
+        condition: service_healthy
+      agenda-tracker-prefect-server:
+        condition: service_healthy
+    logging: *logging
 
 networks:
-  traefik-public:
+  backend:
     driver: bridge
-  backend-internal:
-    driver: bridge
-    internal: true
+    labels:
+      com.agenda-tracker.owner: "agenda-tracker"
+  coolify:
+    external: true
+    name: coolify
 
 volumes:
-  media_data:
-  traefik_letsencrypt:
-  redis_data:
+  agenda_tracker_redis_data:
+    labels:
+      com.agenda-tracker.owner: "agenda-tracker"
+  agenda_tracker_prefect_data:
+    labels:
+      com.agenda-tracker.owner: "agenda-tracker"

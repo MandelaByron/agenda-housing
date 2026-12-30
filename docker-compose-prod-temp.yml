@@ -1,0 +1,198 @@
+# =============================================================================
+# docqa — production stack (STANDALONE, registry-based, rolling-deploy ready).
+#
+#   IMAGE_TAG=<git-sha> docker compose --env-file backend/.env \
+#     -f docker-compose.prod.yml up -d
+#
+# Normally invoked through scripts/deploy.sh, which does the health-gated swap.
+#
+# There is no `build:` section any more — CI builds and pushes to GHCR, and the
+# VPS only pulls. That also takes docqa off the host's shared BuildKit cache,
+# so builds here no longer compete with Coolify's.
+#
+# No standalone `traefik` service: this VPS runs Coolify's coolify-proxy on
+# 80/443. `app` joins its network and is discovered via labels.
+# =============================================================================
+name: docqa
+
+# x-app-build: &app-build
+#   context: ./backend
+#   dockerfile: Dockerfile
+#   # Our own ownership label, applied to every image built from this file.
+#   # Cleanup filters on it, so dangling layers from repeated builds can be
+#   # removed without relying on Compose's own labelling behaviour.
+#   labels:
+#     - "com.docqa.owner=docqa"
+
+x-app-env: &app-env
+  DEBUG: "false"
+  ENVIRONMENT: "production"
+  REDIS_HOST: "docqa-redis"
+  REDIS_PORT: "6379"
+  REDIS_DB: "0"
+  REDIS_PASSWORD: "${REDIS_PASSWORD:?REDIS_PASSWORD is not set — check backend/.env}"
+  TASKIQ_BROKER_URL: "redis://default:${REDIS_PASSWORD}@docqa-redis:6379/1"
+  TASKIQ_RESULT_BACKEND: "redis://default:${REDIS_PASSWORD}@docqa-redis:6379/1"
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+
+  app:
+
+    image: ${IMAGE_REPO:-ghcr.io/mandelabyron/docqa-backend}:${IMAGE_TAG:-latest}
+    pull_policy: always
+    restart: unless-stopped
+    environment: *app-env
+    env_file:
+      - ./backend/.env
+    command: >-
+      uvicorn app.main:app
+      --host 0.0.0.0 --port 8000
+      --workers 2
+      --timeout-graceful-shutdown 25
+    stop_grace_period: 30s
+    networks:
+      - backend
+      - coolify
+    depends_on:
+      docqa-redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - |
+          import sys, urllib.request
+          try:
+              sys.exit(0 if urllib.request.urlopen("http://127.0.0.1:8000/api/v1/health", timeout=10).status == 200 else 1)
+          except Exception:
+              sys.exit(1)
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+    labels:
+      - "traefik.enable=true"
+      # `app` is attached to two networks. Without this, Traefik can pick the
+      # backend-network IP, which it cannot reach, and the route 504s.
+      - "traefik.docker.network=coolify"
+      - "traefik.http.routers.docqa-app.rule=Host(`${DOCQA_API_HOST:-docqa-api.spilledcode.com}`)"
+      - "traefik.http.routers.docqa-app.entrypoints=https"
+      - "traefik.http.routers.docqa-app.tls.certresolver=letsencrypt"
+      - "traefik.http.services.docqa-app.loadbalancer.server.port=8000"
+      # During a rolling swap two containers answer for this Host rule and
+      # Traefik load-balances across both. These settings keep the overlap
+      # invisible:
+      #   healthcheck — drop a server as soon as it stops passing, instead of
+      #                 waiting for the container die event
+      #   retry       — replay a request on the other server if one is caught
+      #                 mid-shutdown
+      - "traefik.http.services.docqa-app.loadbalancer.healthcheck.path=/api/v1/health"
+      - "traefik.http.services.docqa-app.loadbalancer.healthcheck.interval=5s"
+      - "traefik.http.services.docqa-app.loadbalancer.healthcheck.timeout=3s"
+      - "traefik.http.middlewares.docqa-retry.retry.attempts=3"
+      - "traefik.http.middlewares.docqa-retry.retry.initialinterval=100ms"
+      
+
+      # Plain-HTTP router that redirects to HTTPS. Harmless if Coolify already
+      # applies a global redirect; drop these three lines if it does.
+      - "traefik.http.routers.docqa-app-http.rule=Host(`${DOCQA_API_HOST:-docqa-api.spilledcode.com}`)"
+      - "traefik.http.routers.docqa-app-http.entrypoints=http"
+      - "traefik.http.routers.docqa-app-http.middlewares=docqa-https-redirect"
+      - "traefik.http.routers.docqa-app.middlewares=docqa-retry"
+      - "traefik.http.middlewares.docqa-https-redirect.redirectscheme.scheme=https"
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+
+  docqa-redis:
+    image: redis:7-alpine
+    command:
+      - /bin/sh
+      - -c
+      # - Double dollars, so that the variable is not expanded by Docker Compose
+      # - Surround by quotes, so that the shell does not split the password
+      # - The ${variable:?message} syntax causes shell to exit with a non-zero
+      #   code and print a message, when the variable is not set or empty
+      - redis-server --requirepass "$${REDIS_PASSWORD:?REDIS_PASSWORD variable is not set}"
+    env_file:
+      - ./backend/.env
+    # Internal network only — no external host port published
+    volumes:
+      - docqa_redis_data:/data
+    networks:
+      - backend
+    healthcheck:
+      test: [ "CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" ping | grep -q PONG" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+
+  taskiq_worker:
+    image: ${IMAGE_REPO:-ghcr.io/mandelabyron/docqa-backend}:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    environment: *app-env
+    env_file:
+      - ./backend/.env
+    command: taskiq worker app.worker.taskiq_app:broker app.worker.tasks.rag_tasks --workers 2
+    networks:
+      - backend
+    depends_on:
+      app:
+        condition: service_healthy
+      docqa-redis:
+        condition: service_healthy
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+        reservations:
+          memory: 1G
+
+  taskiq_scheduler:
+    image: ${IMAGE_REPO:-ghcr.io/mandelabyron/docqa-backend}:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    command: taskiq scheduler app.worker.taskiq_app:scheduler
+    environment: *app-env
+    logging: *logging
+    networks:
+      - backend
+    depends_on:
+      app:
+        condition: service_healthy
+      docqa-redis:
+        condition: service_healthy
+
+volumes:
+  docqa_redis_data:
+    labels:
+      com.docqa.owner: "docqa"
+
+
+networks:
+  backend:
+    driver: bridge
+    labels:
+      com.docqa.owner: "docqa"
+  coolify:
+    external: true
+    name: coolify
