@@ -10,6 +10,7 @@ from app.schemas.base import BaseSchema
 
 
 class IngestionDocument(BaseSchema):
+    source_key: str | None = None
     city: str
     meeting_title: str
     meeting_date: date | None = None
@@ -25,9 +26,15 @@ class AgendaDocumentIngestRequest(IngestionDocument):
 
 
 class AgendaDocumentBulkIngestRequest(BaseSchema):
-    source_key: str
+    source_key: str | None = None
     scrape_run_id: UUID | None = None
     documents: list[IngestionDocument]
+
+    @model_validator(mode="after")
+    def validate_source_keys(self) -> "AgendaDocumentBulkIngestRequest":
+        if self.source_key is None and any(document.source_key is None for document in self.documents):
+            raise ValueError("Each document must include source_key when the request has no source_key")
+        return self
 
 
 class ScrapeRunCompletionRequest(BaseSchema):

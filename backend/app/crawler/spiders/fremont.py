@@ -127,14 +127,22 @@ class FremontSpider(scrapy.Spider):
 
     def fetch_document(self, document_url: str, *, title: str, date: str | None, cookie_header: str):
         headers = {
-            "accept": "text/html,application/xhtml+xml,application/pdf,*/*",
+            "accept": "application/json, text/plain, */*",
             "accept-language": "en-US,en;q=0.7",
             "cache-control": "no-cache",
             "content-length": "0",
             "cookie": cookie_header,
-            "referer": self.agenda_center_url,
-            "user-agent": self.user_agent,
+            "origin": "https://www.fremont.gov",
+            "pragma": "no-cache",
+            "priority": "u=1, i",
+            "referer": "https://www.fremont.gov/government/agenda-center/",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "same-origin",
+            "sec-gpc": "1",
+            "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
         }
+
 
         try:
             result = requests.get(document_url, headers=headers, timeout=45)

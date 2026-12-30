@@ -25,15 +25,18 @@ class GranicusSpider(scrapy.Spider):
         "https://dublin.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
         "https://cityofepa.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
         "https://belmont-ca.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
-        "https://burlingameca.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+        "https://burlingameca.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
         "https://livermore.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
         "https://halfmoonbay.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
 
         #NEW
         "https://lafayette.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
         "https://oakley.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
-        "https://martinez.granicus.com/ViewPublisherRSS.php?view_id=9&mode=agendas"
-        #"https://emeryville.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas"
+        "https://martinez.granicus.com/ViewPublisherRSS.php?view_id=9&mode=agendas",
+        "https://moraga.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+        "https://redwoodcity-ca.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
+        "https://walnutcreek.granicus.com/ViewPublisherRSS.php?view_id=12&mode=agendas",
+        "https://emeryville.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
     ]
 
     custom_settings = {

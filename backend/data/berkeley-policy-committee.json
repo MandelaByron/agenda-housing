@@ -64,10 +64,16 @@
       "end": 4617
     },
     {
-      "keyword": "California Environmental Quality Act (CEQA)",
-      "matched_text": "California Environmental Quality Act (CEQA)",
+      "keyword": "California Environmental Quality Act",
+      "matched_text": "California Environmental Quality Act",
       "start": 4681,
-      "end": 4724
+      "end": 4717
+    },
+    {
+      "keyword": "CEQA",
+      "matched_text": "CEQA",
+      "start": 4719,
+      "end": 4723
     },
     {
       "keyword": "Zoning",
@@ -80,6 +86,12 @@
       "matched_text": "Rent Stabilization",
       "start": 5279,
       "end": 5297
+    },
+    {
+      "keyword": "Multifamily",
+      "matched_text": "multifamily",
+      "start": 5513,
+      "end": 5524
     },
     {
       "keyword": "Tenants",
@@ -154,10 +166,10 @@
       "end": 7942
     },
     {
-      "keyword": "Housing",
-      "matched_text": "Housing",
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
       "start": 7961,
-      "end": 7968
+      "end": 7979
     },
     {
       "keyword": "Density Bonus",
@@ -176,6 +188,12 @@
       "matched_text": "affordable housing",
       "start": 8356,
       "end": 8374
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 8375,
+      "end": 8386
     },
     {
       "keyword": "Property",
@@ -224,6 +242,12 @@
       "matched_text": "Rent Stabilization",
       "start": 16481,
       "end": 16499
+    },
+    {
+      "keyword": "Multifamily",
+      "matched_text": "multifamily",
+      "start": 16715,
+      "end": 16726
     },
     {
       "keyword": "Tenants",
@@ -328,16 +352,28 @@
       "end": 20946
     },
     {
-      "keyword": "California Environmental Quality Act (CEQA)",
-      "matched_text": "California Environmental Quality Act (CEQA)",
+      "keyword": "California Environmental Quality Act",
+      "matched_text": "California Environmental Quality Act",
       "start": 21010,
-      "end": 21053
+      "end": 21046
+    },
+    {
+      "keyword": "CEQA",
+      "matched_text": "CEQA",
+      "start": 21048,
+      "end": 21052
     },
     {
       "keyword": "Zoning",
       "matched_text": "zoning",
       "start": 21078,
       "end": 21084
+    },
+    {
+      "keyword": "CEQA",
+      "matched_text": "CEQA",
+      "start": 21095,
+      "end": 21099
     },
     {
       "keyword": "Zoning",
@@ -388,6 +424,12 @@
       "end": 22015
     },
     {
+      "keyword": "CEQA",
+      "matched_text": "CEQA",
+      "start": 22257,
+      "end": 22261
+    },
+    {
       "keyword": "Zoning",
       "matched_text": "zoning",
       "start": 22917,
@@ -398,6 +440,12 @@
       "matched_text": "zone",
       "start": 23075,
       "end": 23079
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 23248,
+      "end": 23255
     },
     {
       "keyword": "Housing",
@@ -428,6 +476,12 @@
       "matched_text": "housing",
       "start": 23835,
       "end": 23842
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 24005,
+      "end": 24012
     },
     {
       "keyword": "Housing",
@@ -538,10 +592,22 @@
       "end": 26186
     },
     {
+      "keyword": "CEQA",
+      "matched_text": "CEQA",
+      "start": 26432,
+      "end": 26436
+    },
+    {
       "keyword": "Zoning",
       "matched_text": "zoning",
       "start": 26537,
       "end": 26543
+    },
+    {
+      "keyword": "CEQA",
+      "matched_text": "CEQA",
+      "start": 26839,
+      "end": 26843
     },
     {
       "keyword": "Property",
@@ -592,10 +658,22 @@
       "end": 28257
     },
     {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 28390,
+      "end": 28397
+    },
+    {
       "keyword": "Housing",
       "matched_text": "housing",
       "start": 28398,
       "end": 28405
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 28464,
+      "end": 28471
     },
     {
       "keyword": "Zoning",
@@ -736,10 +814,22 @@
       "end": 36684
     },
     {
+      "keyword": "Multifamily",
+      "matched_text": "multifamily",
+      "start": 38910,
+      "end": 38921
+    },
+    {
       "keyword": "Property",
       "matched_text": "property",
       "start": 40216,
       "end": 40224
+    },
+    {
+      "keyword": "Habitability",
+      "matched_text": "habitability",
+      "start": 40283,
+      "end": 40295
     },
     {
       "keyword": "Property",
@@ -752,6 +842,12 @@
       "matched_text": "Rent Stabilization",
       "start": 40912,
       "end": 40930
+    },
+    {
+      "keyword": "Multifamily",
+      "matched_text": "multifamily",
+      "start": 41224,
+      "end": 41235
     },
     {
       "keyword": "Housing",
@@ -796,10 +892,10 @@
       "end": 42386
     },
     {
-      "keyword": "Housing",
-      "matched_text": "Housing",
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
       "start": 42405,
-      "end": 42412
+      "end": 42423
     },
     {
       "keyword": "Density Bonus",
@@ -818,6 +914,12 @@
       "matched_text": "affordable housing",
       "start": 42800,
       "end": 42818
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 42819,
+      "end": 42830
     },
     {
       "keyword": "Property",
@@ -868,6 +970,12 @@
       "end": 46565
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "In-Lieu Fee",
+      "start": 47272,
+      "end": 47283
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "Density Bonus",
       "start": 47805,
@@ -898,6 +1006,12 @@
       "end": 48234
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 48343,
+      "end": 48354
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "density bonus",
       "start": 50961,
@@ -908,6 +1022,12 @@
       "matched_text": "Housing",
       "start": 51071,
       "end": 51078
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "In-Lieu Fee",
+      "start": 51089,
+      "end": 51100
     },
     {
       "keyword": "Density Bonus",
@@ -976,6 +1096,12 @@
       "end": 53303
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 53304,
+      "end": 53315
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "Density Bonus",
       "start": 53438,
@@ -992,6 +1118,12 @@
       "matched_text": "affordable housing",
       "start": 53805,
       "end": 53823
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 53824,
+      "end": 53835
     },
     {
       "keyword": "Affordable Housing",
@@ -1048,6 +1180,12 @@
       "end": 55893
     },
     {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 56089,
+      "end": 56096
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "density bonus",
       "start": 56211,
@@ -1072,9 +1210,9 @@
       "end": 56413
     },
     {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 57116,
+      "keyword": "Senior Housing",
+      "matched_text": "senior housing",
+      "start": 57109,
       "end": 57123
     },
     {
@@ -1082,6 +1220,12 @@
       "matched_text": "Affordable Housing",
       "start": 58335,
       "end": 58353
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "In-Lieu Fee",
+      "start": 58354,
+      "end": 58365
     },
     {
       "keyword": "Affordable Housing",
@@ -1096,10 +1240,22 @@
       "end": 58516
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 58517,
+      "end": 58528
+    },
+    {
       "keyword": "Affordable Housing",
       "matched_text": "affordable housing",
       "start": 58822,
       "end": 58840
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 58841,
+      "end": 58852
     },
     {
       "keyword": "Affordable Housing",
@@ -1120,10 +1276,22 @@
       "end": 59827
     },
     {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 59910,
+      "end": 59917
+    },
+    {
       "keyword": "Zoning",
       "matched_text": "Zoning",
       "start": 60019,
       "end": 60025
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 60062,
+      "end": 60069
     },
     {
       "keyword": "Specific Plan",
@@ -1142,6 +1310,12 @@
       "matched_text": "affordable housing",
       "start": 60200,
       "end": 60218
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 60286,
+      "end": 60293
     },
     {
       "keyword": "Density Bonus",
@@ -1168,10 +1342,16 @@
       "end": 60678
     },
     {
-      "keyword": "Housing",
-      "matched_text": "Housing",
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 60974,
+      "end": 60985
+    },
+    {
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
       "start": 60995,
-      "end": 61002
+      "end": 61013
     },
     {
       "keyword": "Density Bonus",
@@ -1274,6 +1454,18 @@
       "matched_text": "Density Bonus",
       "start": 62947,
       "end": 62960
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "Density",
+      "start": 63056,
+      "end": 63063
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "Density",
+      "start": 63143,
+      "end": 63150
     },
     {
       "keyword": "Land Use",
@@ -1455,6 +1647,504 @@
   "source_key": "berkeley-policy-committee-land-use-housing-economic-development",
   "city": "Berkeley",
   "meeting_title": "Berkeley Policy Committee agenda",
+  "meeting_date": "2026-06-08",
+  "document_url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/2026-06-08%20Agenda%20Packet%20-%20Land%20Use.pdf",
+  "document_type": "pdf",
+  "text": "BERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE SPECIAL MEETING\n\nMonday, June 08, 2026 10:30 AM\n\n2180 Milvia Street, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. Attend this meeting remotely using Zoom. To request to speak, use the “raise hand” function in Zoom. To join by phone: Dial 1-669-254-5252 or 1-833-568-8864 (Toll Free) and enter Meeting ID: 165 545 9844 . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public record, email policycommittee@berkeleyca.gov. All Committee meetings are recorded.\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\nCalifornia Government Code Section 84308 (Levine Act) Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\nAGENDA\n\nRoll Call\n\nMinutes for Approval\n\nDraft minutes for the Committee's consideration and approval.\n\n1. Minutes - March 2, 2026\n\nCommittee Action Items\n\nThe public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes.\n\nFollowing review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council.\n\n2. Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards From: Councilmember Tregub (Author), Councilmember Bartlett (Co-Sponsor), Councilmember Taplin (Co-Sponsor) Referred Date: May 28, 2026 Due Date: November 12, 2026\n\nRecommendation: Adopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage. Financial Implications: Staff time\n\nContact: Igor Tregub, Councilmember, District 4, (510) 981-7140\n\nUnscheduled Items\n\nNone\n\nThese items are not scheduled for discussion or action at this meeting. The Committee may schedule these items to the Action Calendar of a future Committee meeting.\n\nItems for Future Agendas\n\nRequests by Committee Members to add items to the next agenda\n\nAdjournment\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nWritten communications addressed to the Land Use, Housing & Economic Development Committee and submitted to the City Clerk Department will be distributed to the Committee in advance of the meeting and retained as part of the official record.\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953 and applicable Executive Orders as issued by the Governor that are currently in effect. Members of the City Council who are not members of the standing committee may attend a standing committee meeting even if it results in a quorum being present, provided that the non-members only act as observers and do not participate in the meeting. If only one member of the Council who is not a member of the committee is present for the meeting, the member may participate in the meeting because less than a quorum of the full Council is present. Any member of the public may attend this meeting. Questions regarding public participation may be addressed to the City Clerk Department (510) 981-6900.\n\nCOMMUNICATION ACCESS INFORMATION:\n\nThis meeting is being held in a wheelchair accessible location. To request a disability-related accommodation(s) to participate in the meeting, including auxiliary aids or services, please contact the Disability Services specialist at ada@berkeleyca.gov, (510) 981-6418 (V), or (510) 981-6347 (TDD) at least three business days before the meeting date. Attendees at public meetings are reminded that other attendees may be sensitive to various scents, whether natural or manufactured, in products and materials. Please help the City respect these needs.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nI hereby certify that the agenda for this meeting of the Standing Committee of the Berkeley City Council was posted at the display case located near the walkway in front of the Maudelle Shirek Building, 2134 Martin Luther King Jr. Way, as well as on the City’s website, on June 4, 2026.\n\nMark Numainville, City Clerk\n\nCommunications\n\nCommunications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk Department at (510) 981-6908 or policycommittee@berkeleyca.gov.\n\nBERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE REGULAR MEETING MINUTES\n\nMonday, March 2, 2026\n\n10:00 AM\n\nRedwood Room – 2180 Milvia Street, 6th Floor, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. Attend this meeting remotely using Zoom. To request to speak, use the “raise hand” function in Zoom. To join by phone: Dial 1-669-254-5252 or 1-833-568-8864 (Toll Free) and enter Meeting ID: 161 762 1373 . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public record, email policycommittee@berkeleyca.gov. All Committee meetings are recorded.\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\nCalifornia Government Code Section 84308 (Levine Act) Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\nMINUTES\n\nRoll Call: 10:08 a.m.\n\nPresent: Tregub, Lunaparra, Bartlett\n\nPublic Comment on Non-Agenda Matters – 2 speakers.\n\nMinutes for Approval\n\nDraft minutes for the Committee's consideration and approval.\n\n1. Minutes - February 2, 2026\n\nAction: M/S/C (Bartlett/Tregub) to approve the February 2, 2026 minutes. Vote: All Ayes.\n\nCommittee Action Items\n\nThe public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes.\n\nFollowing review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council.\n\n2. Referral to Establish a Citywide Local Density Bonus Program to Facilitate Lower-Cost Ownership Homes (Condominiums) From: Councilmember Kesarwani (Author), Councilmember Tregub (CoSponsor), Mayor Ishii (Co-Sponsor), Councilmember Blackaby (Co-Sponsor) Referred: January 26, 2026 Due: June 15, 2026\n\nRecommendation: Refer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible.\n\nThe fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the citywide local density bonus should apply to projects that have received a zoning permit since Jan. 1, 2024 or another retroactive date as appropriate to help jumpstart stalled rental development projects.\n\nCommittee Action Items\n\nFinancial Implications: See report\n\nContact: Rashi Kesarwani, Councilmember, District 1, (510) 981-7110 Action: 15 speakers. M/S/C (Bartlett/Lunaparra) to send the item to the City Council with a qualified positive recommendation and with the recommendation revised to read as follows:\n\nRefer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible.\n\nThe fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the local density bonus should apply citywide or downtown and provide language for at least two options for applicability:\n\n1. Projects that have vested prior to January 1, 2025 only; and\n\n2. All projects regardless of vesting date – and to consider a sunset date, or a progress report to help determine an appropriate sunset date. progress report to help determine an appropriate sunset date.\n\nThe reason for providing these two options is so that Council may consider economic conditions and the number of stalled projects at the time that the ordinance is under consideration.\n\nAnd further, to consider removing the exemption on the first 5,000 square feet for the affordable housing in-lieu fee.\n\nFurther, information from staff on whether it is financially feasible and operationally possible to provide Affordable Housing Trust funding to provide for below-marketrate condos on site.\n\nVote: All Ayes.\n\nUnscheduled Items\n\nThese items are not scheduled for discussion or action at this meeting. The Committee may schedule these items to the Action Calendar of a future Committee meeting.\n\nNone\n\nItems for Future Agendas\n\nNone\n\nAdjournment\n\nAction: M/S/C (Bartlett/Tregub) to adjourn the meeting. Vote: All Ayes.\n\nAdjourned at 12:11 p.m.\n\nI hereby certify that the foregoing is a true and correct record of the Land Use, Housing & Economic Development Committee meeting held on March 2, 2026.\n\n____________________________ Rose Thomsen, Deputy City Clerk\n\nCommunications\n\nCommunications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk Department at (510) 981-6908 or policycommittee@berkeleyca.gov.\n\nIgor Tregub, Councilmember District 4 Ben Bartlett, Councilmember District 3 Terry Taplin , Councilmember District 2\n\nCONSENT CALENDAR\n\nJune 9, 2026\n\nTo: Honorable Mayor and Members of the City Council From: Councilmembers Igor Tregub (Author), Councilmember Bartlett (CoSponsor), Councilmember Taplin (Co-Sponsor)\n\nSubject: Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards\n\nRECOMMENDATION\n\nAdopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage.\n\nCURRENT SITUATION AND ITS EFFECTS\n\nCalifornia’s Density Bonus Law (DBL) requires cities and counties to provide developers with increased density and regulatory concessions or incentives for qualifying housing projects that include specified percentages of affordable housing units. Local jurisdictions are generally required to approve these requests unless they demonstrate at least one of a narrow set of findings supported by substantial evidence that the concession or incentive either does not produce actual and identifiable cost reductions for affordable housing, would create a specific adverse impact on public health, safety, or protected historical property that cannot be feasibly mitigated without making the project unaffordable, or would violate state or federal law.1 Courts have interpreted\n\n> 1 Government Code Title 7, Division 1, Chapter 4.3, Section 65915 (d) (1) https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=65915&lawCode=GOV https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=65915&lawCode=GOV\n\nDensity Bonus Law broadly in recent years, limiting the ability of local governments to deny requested concessions and establishing presumptions in favor of developers seeking regulatory relief.2\n\nAs a result of these statutes and interpretations, housing developers in Berkeley have sought to use DBL concessions to exempt projects from the City’s local labor standards adopted through the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance.3 Effective January 1, 2024, the HARD HATS ordinance requires certain housing and commercial development projects to use apprenticeship programs and provide employer-sponsored healthcare benefits for construction workers in order to improve the recruitment, training, and retention of skilled workers. City leaders have viewed these standards as essential to supporting construction quality, workforce development, and equitable economic opportunity within Berkeley’s rapidly growing housing sector.\n\nIn two instances, Berkeley developers requested DBL concessions specifically to avoid compliance with these labor protections. The Berkeley Zoning Adjustments Board (ZAB) approved Use Permit #ZP 2024-0162 on 10/9/2025 and Use Permit #ZP2024-0182 on 11/13/2025. Both Use Permits were appealed by Weinberg, Roger & Rosenfeld on behalf of the Building and Construction Trades Council of Alameda County, AFL-CIO and the Northern California Carpenters Regional Council on 10/28/2025 and 12/1/2025, respectively. The City Council denied the appeals and affirmed the ZAB decisions on 2/23/2026 in part or in whole because the City’s authority to deny such concessions is significantly limited.4\n\nLabor organizations have raised concerns that DBL has been interpreted in ways that extend beyond its intended purpose and undermines worker protections adopted through local democratic processes. SB 1383 would clarify that local labor standards remain enforceable for projects receiving DBL benefits, preserving local authority to establish minimum labor protections within the broader affordable housing framework. Supporters of SB 1383 argue that preserving labor standards supports long-term economic stability, worker safety, and construction quality. They also note that construction workers disproportionately rely on public assistance programs when wages and benefits are inadequate, creating broader fiscal impacts for the state.\n\n> 2 https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-densitybonus-law bonus-law\n\n> 3 https://berkeley.municipal.codes/BMC/13.107.010\n\n> 4 https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-\n\n> 23%20Special%20Annotated%20Agenda%20-%20Council.pdf\n\nAs of April 29, 2026, no formal opposition to SB 1383 has been submitted. Supporters include the State Building & Construction Trades Council of California (Co-source); Western States Council of Sheet Metal Workers (Co-source); California Federation of Labor Unions, AFL-CIO; California Safety and Legislative Board, Smart – Transportation Division; California State Association of Electrical Workers; California State Pipe Trades Council; Construction Trades Workforce Initiative; District Council 16, International Union of Painters and Allied Trades; and Western States Council Sheet Metal, Air, Rail and Transportation.\n\nFINANCIAL IMPLICATIONS\n\nMinimal staff time associated with outreach to the recipients.\n\nENVIRONMENTAL SUSTAINABILITY\n\nThe City of Berkeley supports both affordable housing production and sustainable economic development. Ensuring a stable, well-trained construction workforce promotes high-quality infill development and long-term building performance. Supporting apprenticeship programs also advances workforce development pathways in the clean construction and green building sectors necessary to achieve California’s climate goals.\n\nCONTACT PERSON\n\nCouncilmember Igor Tregub, 510-981-7140, itregub@berkeleyca.gov\n\nAmy Johnson, Legislative Aide, amjohnson@berkeleyca.gov\n\nATTACHMENTS\n\n1. Resolution\n\n2. Fact Sheet\n\nRESOLUTION NO. ##,###N.S.\n\nRESOLUTION IN SUPPORT OF CALIFORNIA SENATE BILL 1383 (ARREGUÍN) RELATING TO DENSITY BONUS LAW AND LOCAL LABOR STANDARDS\n\nWHEREAS, Senate Bill (SB) 1383, which proposes to amend Section 65915 of the Government Code, was introduced to the State Legislature for consideration on February 20, 2026, and most recently amended on March 23, 2026; and\n\nWHEREAS, California’s Density Bonus Law was enacted to encourage affordable housing production by allowing developers to leverage density increases and regulatory concessions for qualifying housing developments containing affordable units; and\n\nWHEREAS, in 2023, the City of Berkeley adopted the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance to improve the recruitment, training, retention, safety, and economic stability of skilled construction workers through apprenticeship and healthcare requirements on qualifying development projects; and\n\nWHEREAS, housing development projects in Berkeley have sought exemptions from these labor standards through Density Bonus Law concessions, and the City’s ability to deny such requests has been constrained by existing state law and interpretations; and\n\nWHEREAS, the City of Berkeley supports policies that advance affordable housing production together with fair labor standards, economic justice, and responsible development practices and SB 1383 seeks to preserve local labor protections while continuing to support affordable housing production throughout California; and\n\nWHEREAS, SB 1383, if passed, will clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions; and\n\nNOW, THEREFORE, BE IT RESOLVED that the Berkeley City Council hereby registers its strong support to Senate Bill 1383; and\n\nBE IT FURTHER RESOLVED that a copy of this resolution will be sent to Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks; and\n\nBE IT FURTHER RESOLVED that the City of Berkeley reaffirms its commitment to both affordable housing production and strong labor protections that support safe working conditions, workforce development, construction quality, and equitable economic opportunities.\n\nPage 5 of 5\n\nSB 1383 – Housing development: density bonus: labor standards.\n\nSUMMARY_______________________________\n\nSB 1383 (Arreguín) clarifies California’s Density Bonus Law to ensure that essential construction labor standards cannot be waived when seeking concessions or incentives. The bill protects construction workers while maintaining the law’s goal of promoting affordable housing development.\n\nBACKGROUND__________________ ______\n\nCalifornia’s Density Bonus Law was established to incentivize the development of affordable housing by allowing developers to receive concessions such as increased density, reduced parking requirements, or other regulatory relief. The intent of the law is to balance increased housing production with responsible development practices. However, recent cases have demonstrated that developers have attempted to use these concessions to bypass critical labor protections.\n\nThese labor standards, including prevailing wage laws, apprenticeship requirements, and employer-sponsored health care, are foundational to ensuring a skilled, safe, and fairly compensated construction workforce.\n\nPROBLEM_______________________________\n\nRecent misuse of the Density Bonus Law has allowed developers to request waivers from core local labor protections under the guise of regulatory concessions.\n\nthreatens the stability of California’s construction workforce and the quality of housing development.\n\nSOLUTION_______________________________\n\nSB 1383 restores the original intent of the Density Bonus Law by clarifying that concessions and incentives cannot include the waiver of essential labor standards. The bill preserves key labor standards that support fair compensation, workforce development, and essential protections for workers in the construction industry.\n\nIn doing so, SB 1383 prevents the misuse of density bonus concessions to erode critical worker protections and ensures that housing development can continue without compromising the safety, training, and economic security of the workforce responsible for building it.\n\nCONTACT_______________________________ Luis Amezcua (916) 651-4007 Luis.Amezcua@sen.ca.gov\n\nSUPPORT ______________________________\n\n(Co-Sponsors) State Building and Construction Trades Council Western States Council of Sheet Metal Workers\n\nFor example, in Berkeley, developers sought exemptions from prevailing wage requirements, apprenticeship standards, and health care protections. This creates several serious issues, including undermining worker safety and economic security, weakening workforce training pipelines, creating unfair competition by undercutting responsible contractors, and misinterpreting the original intent of the Density Bonus Law. Allowing these waivers ultimately",
+  "content_markdown": "## **BERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE SPECIAL MEETING**\n\n**Monday, June 08, 2026 10:30 AM**\n\n2180 Milvia Street, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. [Attend this meeting remotely using Zoom. To request to speak, use the “raise hand” function in](https://cityofberkeley-info.zoomgov.com/j/1655459844) Zoom. To join by phone: Dial **1-669-254-5252 or 1-833-568-8864 (Toll Free)** and enter **Meeting ID: 165 545 9844** . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public [record, email policycommittee@berkeleyca.gov.  All Committee meetings are recorded.](mailto:policycommittee@berkeleyca.gov)\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\n**California Government Code Section 84308 (Levine Act)** Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\n## **AGENDA**\n\n### **Roll Call**\n\n## **Minutes for Approval**\n\n_Draft minutes for the Committee's consideration and approval._\n\n### **1. Minutes - March 2, 2026**\n\n## **Committee Action Items**\n\n_The public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes._\n\n_Following review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council._\n\n**2. Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards From: Councilmember Tregub (Author), Councilmember Bartlett (Co-Sponsor), Councilmember Taplin (Co-Sponsor) Referred Date: May 28, 2026 Due Date: November 12, 2026**\n\n**Recommendation:** Adopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage. **Financial Implications:** Staff time\n\nContact: Igor Tregub, Councilmember, District 4, (510) 981-7140\n\n## **Unscheduled Items**\n\n- **None**\n\n_These items are not scheduled for discussion or action at this meeting.  The Committee may schedule these items to the Action Calendar of a future Committee meeting._\n\n## **Items for Future Agendas**\n\n- **Requests by Committee Members to add items to the next agenda**\n\n## **Adjournment**\n\n_~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~_\n\n_Written communications addressed to the Land Use, Housing & Economic Development Committee and submitted to the City Clerk Department will be distributed to the Committee in advance of the meeting and retained as part of the official record._\n\n_This meeting will be conducted in accordance with the Brown Act, Government Code Section 54953 and applicable Executive Orders as issued by the Governor that are currently in effect. Members of the City Council who are not members of the standing committee may attend a standing committee meeting even if it results in a quorum being present, provided that the non-members only act as observers and do not participate in the meeting. If only one member of the Council who is not a member of the committee is present for the meeting, the member may participate in the meeting because less than a quorum of the full Council is present. Any member of the public may attend this meeting.  Questions regarding public participation may be addressed to the City Clerk Department (510) 981-6900._\n\n##### COMMUNICATION ACCESS INFORMATION:\n\nThis meeting is being held in a wheelchair accessible location. To request a disability-related accommodation(s) to participate in the meeting, including auxiliary aids or services, please contact the Disability Services specialist at <u>[ada@berkeleyca.gov, (510) 981-6418 (V), or (510) 981-6347 (TDD) at](mailto:ada@berkeleyca.gov)</u> least three business days before the meeting date. Attendees at public meetings are reminded that other attendees may be sensitive to various scents, whether natural or manufactured, in products and materials. Please help the City respect these needs.\n\n_~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~_\n\nI hereby certify that the agenda for this meeting of the Standing Committee of the Berkeley City Council was posted at the display case located near the walkway in front of the Maudelle Shirek Building, 2134 Martin Luther King Jr. Way, as well as on the City’s website, on June 4, 2026.\n\nMark Numainville, City Clerk\n\n## **Communications**\n\n_Communications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk [Department at (510) 981-6908 or policycommittee@berkeleyca.gov.](mailto:policycommittee@berkeleyca.gov)_\n\n## **BERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE REGULAR MEETING MINUTES**\n\n## **Monday, March 2, 2026**\n\n## **10:00 AM**\n\nRedwood Room – 2180 Milvia Street, 6th Floor, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. [Attend this meeting remotely using Zoom.  To request to speak, use the “raise hand” function in](https://cityofberkeley-info.zoomgov.com/j/1617621373) Zoom. To join by phone: Dial **1-669-254-5252 or 1-833-568-8864 (Toll Free)** and enter **Meeting ID: 161 762 1373** . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public [record, email policycommittee@berkeleyca.gov.  All Committee meetings are recorded.](mailto:policycommittee@berkeleyca.gov)\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\n**California Government Code Section 84308 (Levine Act)** Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\n## **MINUTES**\n\n**Roll Call:** 10:08 a.m.\n\n**Present:** Tregub, Lunaparra, Bartlett\n\n**Public Comment on Non-Agenda Matters –** 2 speakers.\n\n## **Minutes for Approval**\n\n_Draft minutes for the Committee's consideration and approval._\n\n### **1. Minutes - February 2, 2026**\n\n**Action:** M/S/C (Bartlett/Tregub) to approve the February 2, 2026 minutes. **Vote:** All Ayes.\n\n## **Committee Action Items**\n\n_The public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes._\n\n_Following review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council._\n\n### **2. Referral to Establish a Citywide Local Density Bonus Program to Facilitate Lower-Cost Ownership Homes (Condominiums) From: Councilmember Kesarwani (Author), Councilmember Tregub (CoSponsor), Mayor Ishii (Co-Sponsor), Councilmember Blackaby (Co-Sponsor) Referred: January 26, 2026 Due: June 15, 2026**\n\n**Recommendation:** Refer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible.\n\nThe fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the citywide local density bonus should apply to projects that have received a zoning permit since Jan. 1, 2024 or another retroactive date as appropriate to help jumpstart stalled rental development projects.\n\n## **Committee Action Items**\n\n**Financial Implications:** See report\n\nContact: Rashi Kesarwani, Councilmember, District 1, (510) 981-7110 **Action:** 15 speakers.  M/S/C (Bartlett/Lunaparra) to send the item to the City Council with a qualified positive recommendation and with the recommendation revised to read as follows:\n\n_Refer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible._\n\n_The fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the local density bonus should apply citywide or downtown and provide language for at least two options for applicability:_\n\n_1. Projects that have vested prior to January 1, 2025 only; and_\n\n_2. All projects regardless of vesting date – and to consider a sunset date, or a progress report to help determine an appropriate sunset date._\n\n_The reason for providing these two options is so that Council may consider economic conditions and the number of stalled projects at the time that the ordinance is under consideration._\n\n_And further, to consider removing the exemption on the first 5,000 square feet for the affordable housing in-lieu fee._\n\n_Further, information from staff on whether it is financially feasible and operationally possible to provide Affordable Housing Trust funding to provide for below-marketrate condos on site._\n\n**Vote:** All Ayes.\n\n## **Unscheduled Items**\n\n_These items are not scheduled for discussion or action at this meeting.  The Committee may schedule these items to the Action Calendar of a future Committee meeting._\n\n- None\n\n## **Items for Future Agendas**\n\n- None\n\n## **Adjournment**\n\n**Action:** M/S/C (Bartlett/Tregub) to adjourn the meeting. **Vote:** All Ayes.\n\nAdjourned at 12:11 p.m.\n\nI hereby certify that the foregoing is a true and correct record of the Land Use, Housing & Economic Development Committee meeting held on March 2, 2026.\n\n____________________________ Rose Thomsen, Deputy City Clerk\n\n## **Communications**\n\n_Communications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk [Department at (510) 981-6908 or policycommittee@berkeleyca.gov.](mailto:policycommittee@berkeleyca.gov)_\n\n**Igor Tregub,** Councilmember District 4 **Ben Bartlett,** Councilmember District 3 **Terry Taplin** , Councilmember District 2\n\n<u>CONSENT CALENDAR</u>\n\nJune 9, 2026\n\nTo: Honorable Mayor and Members of the City Council From: Councilmembers Igor Tregub (Author), Councilmember Bartlett (CoSponsor), Councilmember Taplin (Co-Sponsor)\n\nSubject: Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards\n\n### <u>RECOMMENDATION</u>\n\nAdopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage.\n\n### <u>CURRENT SITUATION AND ITS EFFECTS</u>\n\nCalifornia’s Density Bonus Law (DBL) requires cities and counties to provide developers with increased density and regulatory concessions or incentives for qualifying housing projects that include specified percentages of affordable housing units. Local jurisdictions are generally required to approve these requests unless they demonstrate at least one of a narrow set of findings supported by substantial evidence that the concession or incentive either does not produce actual and identifiable cost reductions for affordable housing, would create a specific adverse impact on public health, safety, or protected historical property that cannot be feasibly mitigated without making the project unaffordable, or would violate state or federal law.<sup>1</sup> Courts have interpreted\n\n> 1 Government Code Title 7, Division 1, Chapter 4.3, Section 65915 (d) (1) <u>https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=65915&lawCode=GOV</u>\n\nDensity Bonus Law broadly in recent years, limiting the ability of local governments to deny requested concessions and establishing presumptions in favor of developers seeking regulatory relief.<sup>2</sup>\n\nAs a result of these statutes and interpretations, housing developers in Berkeley have sought to use DBL concessions to exempt projects from the City’s local labor standards adopted through the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance.<sup>3</sup> Effective January 1, 2024, the HARD HATS ordinance requires certain housing and commercial development projects to use apprenticeship programs and provide employer-sponsored healthcare benefits for construction workers in order to improve the recruitment, training, and retention of skilled workers. City leaders have viewed these standards as essential to supporting construction quality, workforce development, and equitable economic opportunity within Berkeley’s rapidly growing housing sector.\n\nIn two instances, Berkeley developers requested DBL concessions specifically to avoid compliance with these labor protections. The Berkeley Zoning Adjustments Board (ZAB) approved Use Permit #ZP 2024-0162 on 10/9/2025 and Use Permit #ZP2024-0182 on 11/13/2025. Both Use Permits were appealed by Weinberg, Roger & Rosenfeld on behalf of the Building and Construction Trades Council of Alameda County, AFL-CIO and the Northern California Carpenters Regional Council on 10/28/2025 and 12/1/2025, respectively. The City Council denied the appeals and affirmed the ZAB decisions on 2/23/2026 in part or in whole because the City’s authority to deny such concessions is significantly limited.<sup>4</sup>\n\nLabor organizations have raised concerns that DBL has been interpreted in ways that extend beyond its intended purpose and undermines worker protections adopted through local democratic processes. SB 1383 would clarify that local labor standards remain enforceable for projects receiving DBL benefits, preserving local authority to establish minimum labor protections within the broader affordable housing framework. Supporters of SB 1383 argue that preserving labor standards supports long-term economic stability, worker safety, and construction quality. They also note that construction workers disproportionately rely on public assistance programs when wages and benefits are inadequate, creating broader fiscal impacts for the state.\n\n> 2 <u>[https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-density-](https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-density-bonus-law) [bonus-law](https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-density-bonus-law)</u>\n\n> 3 <u>https://berkeley.municipal.codes/BMC/13.107.010</u>\n\n> 4 <u>[https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-](https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-23%20Special%20Annotated%20Agenda%20-%20Council.pdf)</u>\n\n> <u>[23%20Special%20Annotated%20Agenda%20-%20Council.pdf](https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-23%20Special%20Annotated%20Agenda%20-%20Council.pdf)</u>\n\nAs of April 29, 2026, no formal opposition to SB 1383 has been submitted. Supporters include the State Building & Construction Trades Council of California (Co-source); Western States Council of Sheet Metal Workers (Co-source); California Federation of Labor Unions, AFL-CIO; California Safety and Legislative Board, Smart – Transportation Division; California State Association of Electrical Workers; California State Pipe Trades Council; Construction Trades Workforce Initiative; District Council 16, International Union of Painters and Allied Trades; and Western States Council Sheet Metal, Air, Rail and Transportation.\n\n### <u>FINANCIAL IMPLICATIONS</u>\n\nMinimal staff time associated with outreach to the recipients.\n\n### <u>ENVIRONMENTAL SUSTAINABILITY</u>\n\nThe City of Berkeley supports both affordable housing production and sustainable economic development. Ensuring a stable, well-trained construction workforce promotes high-quality infill development and long-term building performance. Supporting apprenticeship programs also advances workforce development pathways in the clean construction and green building sectors necessary to achieve California’s climate goals.\n\n### <u>CONTACT PERSON</u>\n\nCouncilmember Igor Tregub, 510-981-7140, <u>[itregub@berkeleyca.gov](mailto:itregub@berkeleyca.gov)</u>\n\nAmy Johnson, Legislative Aide, <u>[amjohnson@berkeleyca.gov](mailto:amjohnson@berkeleyca.gov)</u>\n\n### <u>ATTACHMENTS</u>\n\n1. Resolution\n\n2. Fact Sheet\n\n### **RESOLUTION NO. ##,###N.S.**\n\n### **RESOLUTION IN SUPPORT OF CALIFORNIA SENATE BILL 1383 (ARREGUÍN) RELATING TO DENSITY BONUS LAW AND LOCAL LABOR STANDARDS**\n\n**WHEREAS,** Senate Bill (SB) 1383, which proposes to amend Section 65915 of the Government Code, was introduced to the State Legislature for consideration on February 20, 2026, and most recently amended on March 23, 2026; and\n\n**WHEREAS,** California’s Density Bonus Law was enacted to encourage affordable housing production by allowing developers to leverage density increases and regulatory concessions for qualifying housing developments containing affordable units; and\n\n**WHEREAS,** in 2023, the City of Berkeley adopted the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance to improve the recruitment, training, retention, safety, and economic stability of skilled construction workers through apprenticeship and healthcare requirements on qualifying development projects; and\n\n**WHEREAS,** housing development projects in Berkeley have sought exemptions from these labor standards through Density Bonus Law concessions, and the City’s ability to deny such requests has been constrained by existing state law and interpretations; and\n\n**WHEREAS,** the City of Berkeley supports policies that advance affordable housing production together with fair labor standards, economic justice, and responsible development practices and SB 1383 seeks to preserve local labor protections while continuing to support affordable housing production throughout California; and\n\n**WHEREAS,** SB 1383, if passed, will clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions; and\n\n**NOW, THEREFORE, BE IT RESOLVED** that the Berkeley City Council hereby registers its strong support to Senate Bill 1383; and\n\n**BE IT FURTHER RESOLVED** that a copy of this resolution will be sent to Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks; and\n\n**BE IT FURTHER RESOLVED** that the City of Berkeley reaffirms its commitment to both affordable housing production and strong labor protections that support safe working conditions, workforce development, construction quality, and equitable economic opportunities.\n\n##### Page 5 of 5\n\n# **SB 1383 – Housing development: density bonus: labor standards.**\n\n#### **<u>SUMMARY_______________________________</u>**\n\nSB 1383 (Arreguín) clarifies California’s Density Bonus Law to ensure that essential construction labor standards cannot be waived when seeking concessions or incentives. The bill protects construction workers while maintaining the law’s goal of promoting affordable housing development.\n\n#### **<u>BACKGROUND__________________      ______</u>**\n\nCalifornia’s Density Bonus Law was established to incentivize the development of affordable housing by allowing developers to receive concessions such as increased density, reduced parking requirements, or other regulatory relief. The intent of the law is to balance increased housing production with responsible development practices. However, recent cases have demonstrated that developers have attempted to use these concessions to bypass critical labor protections.\n\nThese labor standards, including prevailing wage laws, apprenticeship requirements, and employer-sponsored health care, are foundational to ensuring a skilled, safe, and fairly compensated construction workforce.\n\n#### **<u>PROBLEM_______________________________</u>**\n\nRecent misuse of the Density Bonus Law has allowed developers to request waivers from core local labor protections under the guise of regulatory concessions.\n\nthreatens the stability of California’s construction workforce and the quality of housing development.\n\n#### **<u>SOLUTION_______________________________</u>**\n\nSB 1383 restores the original intent of the Density Bonus Law by clarifying that concessions and incentives cannot include the waiver of essential labor standards. The bill preserves key labor standards that support fair compensation, workforce development, and essential protections for workers in the construction industry.\n\nIn doing so, SB 1383 prevents the misuse of density bonus concessions to erode critical worker protections and ensures that housing development can continue without compromising the safety, training, and economic security of the workforce responsible for building it.\n\n**<u>CONTACT_______________________________</u>** Luis Amezcua (916) 651-4007 <u>[Luis.Amezcua@sen.ca.gov](mailto:Luis.Amezcua@sen.ca.gov)</u>\n\n#### **<u>SUPPORT    ______________________________</u>**\n\n(Co-Sponsors) State Building and Construction Trades Council Western States Council of Sheet Metal Workers\n\nFor example, in Berkeley, developers sought exemptions from prevailing wage requirements, apprenticeship standards, and health care protections. This creates several serious issues, including undermining worker safety and economic security, weakening workforce training pipelines, creating unfair competition by undercutting responsible contractors, and misinterpreting the original intent of the Density Bonus Law. Allowing these waivers ultimately",
+  "matched_keywords": [
+    {
+      "keyword": "Land Use",
+      "matched_text": "LAND USE",
+      "start": 22,
+      "end": 30
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "HOUSING",
+      "start": 32,
+      "end": 39
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "Housing",
+      "start": 3500,
+      "end": 3507
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 3521,
+      "end": 3534
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 3904,
+      "end": 3917
+    },
+    {
+      "keyword": "Land Use",
+      "matched_text": "Land Use",
+      "start": 4709,
+      "end": 4717
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "Housing",
+      "start": 4719,
+      "end": 4726
+    },
+    {
+      "keyword": "Land Use",
+      "matched_text": "LAND USE",
+      "start": 7001,
+      "end": 7009
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "HOUSING",
+      "start": 7011,
+      "end": 7018
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 10671,
+      "end": 10684
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 11002,
+      "end": 11015
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 11041,
+      "end": 11054
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 11230,
+      "end": 11243
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 11265,
+      "end": 11278
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 11345,
+      "end": 11363
+    },
+    {
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
+      "start": 11382,
+      "end": 11400
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 11508,
+      "end": 11521
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 11643,
+      "end": 11656
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 11777,
+      "end": 11795
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 11796,
+      "end": 11807
+    },
+    {
+      "keyword": "Property",
+      "matched_text": "property",
+      "start": 11817,
+      "end": 11825
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 12054,
+      "end": 12067
+    },
+    {
+      "keyword": "Zoning",
+      "matched_text": "zoning",
+      "start": 12114,
+      "end": 12120
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 12611,
+      "end": 12624
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 12650,
+      "end": 12663
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 12839,
+      "end": 12852
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 12874,
+      "end": 12887
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 12954,
+      "end": 12972
+    },
+    {
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
+      "start": 12991,
+      "end": 13009
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 13117,
+      "end": 13130
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 13252,
+      "end": 13265
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 13386,
+      "end": 13404
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 13405,
+      "end": 13416
+    },
+    {
+      "keyword": "Property",
+      "matched_text": "property",
+      "start": 13426,
+      "end": 13434
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 13654,
+      "end": 13667
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 14312,
+      "end": 14330
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 14331,
+      "end": 14342
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "Affordable Housing",
+      "start": 14453,
+      "end": 14471
+    },
+    {
+      "keyword": "Land Use",
+      "matched_text": "Land Use",
+      "start": 14958,
+      "end": 14966
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "Housing",
+      "start": 14968,
+      "end": 14975
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "Housing",
+      "start": 15795,
+      "end": 15802
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 15816,
+      "end": 15829
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 16035,
+      "end": 16048
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 16373,
+      "end": 16386
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 16463,
+      "end": 16470
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 16527,
+      "end": 16534
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 16582,
+      "end": 16600
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 16877,
+      "end": 16895
+    },
+    {
+      "keyword": "Property",
+      "matched_text": "property",
+      "start": 16986,
+      "end": 16994
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 17406,
+      "end": 17419
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 17654,
+      "end": 17661
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 17985,
+      "end": 17992
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 18399,
+      "end": 18406
+    },
+    {
+      "keyword": "Zoning",
+      "matched_text": "Zoning",
+      "start": 18556,
+      "end": 18562
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 19492,
+      "end": 19510
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 20936,
+      "end": 20954
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "DENSITY BONUS",
+      "start": 21603,
+      "end": 21616
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 21894,
+      "end": 21907
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 21937,
+      "end": 21955
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 22002,
+      "end": 22009
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 22062,
+      "end": 22069
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 22499,
+      "end": 22506
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 22598,
+      "end": 22611
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 22804,
+      "end": 22822
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 23008,
+      "end": 23026
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 23181,
+      "end": 23194
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 23697,
+      "end": 23715
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "Housing",
+      "start": 23901,
+      "end": 23908
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 23922,
+      "end": 23935
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 24037,
+      "end": 24050
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 24251,
+      "end": 24269
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 24334,
+      "end": 24347
+    },
+    {
+      "keyword": "Affordable Housing",
+      "matched_text": "affordable housing",
+      "start": 24402,
+      "end": 24420
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 24485,
+      "end": 24492
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 24598,
+      "end": 24605
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 25067,
+      "end": 25080
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 25287,
+      "end": 25294
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 25394,
+      "end": 25407
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "density bonus",
+      "start": 25721,
+      "end": 25734
+    },
+    {
+      "keyword": "Housing",
+      "matched_text": "housing",
+      "start": 25801,
+      "end": 25808
+    },
+    {
+      "keyword": "Density Bonus",
+      "matched_text": "Density Bonus",
+      "start": 26583,
+      "end": 26596
+    }
+  ]
+},
+{
+  "source_key": "berkeley-policy-committee-land-use-housing-economic-development",
+  "city": "Berkeley",
+  "meeting_title": "Berkeley Policy Committee agenda",
   "meeting_date": "2026-03-02",
   "document_url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/2026-03-02%20Agenda%20Packet%20-%20Land%20Use.pdf",
   "document_type": "pdf",
@@ -1510,10 +2200,10 @@
       "end": 4219
     },
     {
-      "keyword": "Housing",
-      "matched_text": "Housing",
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
       "start": 4238,
-      "end": 4245
+      "end": 4256
     },
     {
       "keyword": "Density Bonus",
@@ -1532,6 +2222,12 @@
       "matched_text": "affordable housing",
       "start": 4633,
       "end": 4651
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 4652,
+      "end": 4663
     },
     {
       "keyword": "Property",
@@ -1618,10 +2314,16 @@
       "end": 12737
     },
     {
-      "keyword": "California Environmental Quality Act (CEQA)",
-      "matched_text": "California Environmental Quality Act (CEQA)",
+      "keyword": "California Environmental Quality Act",
+      "matched_text": "California Environmental Quality Act",
       "start": 12801,
-      "end": 12844
+      "end": 12837
+    },
+    {
+      "keyword": "CEQA",
+      "matched_text": "CEQA",
+      "start": 12839,
+      "end": 12843
     },
     {
       "keyword": "Zoning",
@@ -1640,6 +2342,12 @@
       "matched_text": "Rent Stabilization",
       "start": 14028,
       "end": 14046
+    },
+    {
+      "keyword": "Multifamily",
+      "matched_text": "multifamily",
+      "start": 14262,
+      "end": 14273
     },
     {
       "keyword": "Tenants",
@@ -1720,10 +2428,10 @@
       "end": 17456
     },
     {
-      "keyword": "Housing",
-      "matched_text": "Housing",
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
       "start": 17475,
-      "end": 17482
+      "end": 17493
     },
     {
       "keyword": "Density Bonus",
@@ -1742,6 +2450,12 @@
       "matched_text": "affordable housing",
       "start": 17870,
       "end": 17888
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 17889,
+      "end": 17900
     },
     {
       "keyword": "Property",
@@ -1810,10 +2524,10 @@
       "end": 20458
     },
     {
-      "keyword": "Housing",
-      "matched_text": "Housing",
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
       "start": 20477,
-      "end": 20484
+      "end": 20495
     },
     {
       "keyword": "Density Bonus",
@@ -1832,6 +2546,12 @@
       "matched_text": "affordable housing",
       "start": 20872,
       "end": 20890
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 20891,
+      "end": 20902
     },
     {
       "keyword": "Property",
@@ -1882,6 +2602,12 @@
       "end": 24638
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "In-Lieu Fee",
+      "start": 25345,
+      "end": 25356
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "Density Bonus",
       "start": 25878,
@@ -1912,6 +2638,12 @@
       "end": 26307
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 26416,
+      "end": 26427
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "density bonus",
       "start": 29034,
@@ -1922,6 +2654,12 @@
       "matched_text": "Housing",
       "start": 29144,
       "end": 29151
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "In-Lieu Fee",
+      "start": 29162,
+      "end": 29173
     },
     {
       "keyword": "Density Bonus",
@@ -1990,6 +2728,12 @@
       "end": 31376
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 31377,
+      "end": 31388
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "Density Bonus",
       "start": 31511,
@@ -2006,6 +2750,12 @@
       "matched_text": "affordable housing",
       "start": 31878,
       "end": 31896
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 31897,
+      "end": 31908
     },
     {
       "keyword": "Affordable Housing",
@@ -2062,6 +2812,12 @@
       "end": 33966
     },
     {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 34162,
+      "end": 34169
+    },
+    {
       "keyword": "Density Bonus",
       "matched_text": "density bonus",
       "start": 34284,
@@ -2086,9 +2842,9 @@
       "end": 34486
     },
     {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 35189,
+      "keyword": "Senior Housing",
+      "matched_text": "senior housing",
+      "start": 35182,
       "end": 35196
     },
     {
@@ -2096,6 +2852,12 @@
       "matched_text": "Affordable Housing",
       "start": 36408,
       "end": 36426
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "In-Lieu Fee",
+      "start": 36427,
+      "end": 36438
     },
     {
       "keyword": "Affordable Housing",
@@ -2110,10 +2872,22 @@
       "end": 36589
     },
     {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 36590,
+      "end": 36601
+    },
+    {
       "keyword": "Affordable Housing",
       "matched_text": "affordable housing",
       "start": 36895,
       "end": 36913
+    },
+    {
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 36914,
+      "end": 36925
     },
     {
       "keyword": "Affordable Housing",
@@ -2134,10 +2908,22 @@
       "end": 37900
     },
     {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 37983,
+      "end": 37990
+    },
+    {
       "keyword": "Zoning",
       "matched_text": "Zoning",
       "start": 38092,
       "end": 38098
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 38135,
+      "end": 38142
     },
     {
       "keyword": "Specific Plan",
@@ -2156,6 +2942,12 @@
       "matched_text": "affordable housing",
       "start": 38273,
       "end": 38291
+    },
+    {
+      "keyword": "Density",
+      "matched_text": "density",
+      "start": 38359,
+      "end": 38366
     },
     {
       "keyword": "Density Bonus",
@@ -2182,10 +2974,16 @@
       "end": 38751
     },
     {
-      "keyword": "Housing",
-      "matched_text": "Housing",
+      "keyword": "In-Lieu Fee",
+      "matched_text": "in-lieu fee",
+      "start": 39047,
+      "end": 39058
+    },
+    {
+      "keyword": "Housing Trust Fund",
+      "matched_text": "Housing Trust Fund",
       "start": 39068,
-      "end": 39075
+      "end": 39086
     },
     {
       "keyword": "Density Bonus",
@@ -2288,468 +3086,12 @@
       "matched_text": "Density Bonus",
       "start": 41020,
       "end": 41033
-    }
-  ]
-},
-{
-  "source_key": "berkeley-policy-committee-land-use-housing-economic-development",
-  "city": "Berkeley",
-  "meeting_title": "Berkeley Policy Committee agenda",
-  "meeting_date": "2026-06-08",
-  "document_url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/2026-06-08%20Agenda%20Packet%20-%20Land%20Use.pdf",
-  "document_type": "pdf",
-  "text": "BERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE SPECIAL MEETING\n\nMonday, June 08, 2026 10:30 AM\n\n2180 Milvia Street, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. Attend this meeting remotely using Zoom. To request to speak, use the “raise hand” function in Zoom. To join by phone: Dial 1-669-254-5252 or 1-833-568-8864 (Toll Free) and enter Meeting ID: 165 545 9844 . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public record, email policycommittee@berkeleyca.gov. All Committee meetings are recorded.\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\nCalifornia Government Code Section 84308 (Levine Act) Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\nAGENDA\n\nRoll Call\n\nMinutes for Approval\n\nDraft minutes for the Committee's consideration and approval.\n\n1. Minutes - March 2, 2026\n\nCommittee Action Items\n\nThe public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes.\n\nFollowing review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council.\n\n2. Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards From: Councilmember Tregub (Author), Councilmember Bartlett (Co-Sponsor), Councilmember Taplin (Co-Sponsor) Referred Date: May 28, 2026 Due Date: November 12, 2026\n\nRecommendation: Adopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage. Financial Implications: Staff time\n\nContact: Igor Tregub, Councilmember, District 4, (510) 981-7140\n\nUnscheduled Items\n\nNone\n\nThese items are not scheduled for discussion or action at this meeting. The Committee may schedule these items to the Action Calendar of a future Committee meeting.\n\nItems for Future Agendas\n\nRequests by Committee Members to add items to the next agenda\n\nAdjournment\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nWritten communications addressed to the Land Use, Housing & Economic Development Committee and submitted to the City Clerk Department will be distributed to the Committee in advance of the meeting and retained as part of the official record.\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953 and applicable Executive Orders as issued by the Governor that are currently in effect. Members of the City Council who are not members of the standing committee may attend a standing committee meeting even if it results in a quorum being present, provided that the non-members only act as observers and do not participate in the meeting. If only one member of the Council who is not a member of the committee is present for the meeting, the member may participate in the meeting because less than a quorum of the full Council is present. Any member of the public may attend this meeting. Questions regarding public participation may be addressed to the City Clerk Department (510) 981-6900.\n\nCOMMUNICATION ACCESS INFORMATION:\n\nThis meeting is being held in a wheelchair accessible location. To request a disability-related accommodation(s) to participate in the meeting, including auxiliary aids or services, please contact the Disability Services specialist at ada@berkeleyca.gov, (510) 981-6418 (V), or (510) 981-6347 (TDD) at least three business days before the meeting date. Attendees at public meetings are reminded that other attendees may be sensitive to various scents, whether natural or manufactured, in products and materials. Please help the City respect these needs.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nI hereby certify that the agenda for this meeting of the Standing Committee of the Berkeley City Council was posted at the display case located near the walkway in front of the Maudelle Shirek Building, 2134 Martin Luther King Jr. Way, as well as on the City’s website, on June 4, 2026.\n\nMark Numainville, City Clerk\n\nCommunications\n\nCommunications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk Department at (510) 981-6908 or policycommittee@berkeleyca.gov.\n\nBERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE REGULAR MEETING MINUTES\n\nMonday, March 2, 2026\n\n10:00 AM\n\nRedwood Room – 2180 Milvia Street, 6th Floor, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. Attend this meeting remotely using Zoom. To request to speak, use the “raise hand” function in Zoom. To join by phone: Dial 1-669-254-5252 or 1-833-568-8864 (Toll Free) and enter Meeting ID: 161 762 1373 . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public record, email policycommittee@berkeleyca.gov. All Committee meetings are recorded.\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\nCalifornia Government Code Section 84308 (Levine Act) Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\nMINUTES\n\nRoll Call: 10:08 a.m.\n\nPresent: Tregub, Lunaparra, Bartlett\n\nPublic Comment on Non-Agenda Matters – 2 speakers.\n\nMinutes for Approval\n\nDraft minutes for the Committee's consideration and approval.\n\n1. Minutes - February 2, 2026\n\nAction: M/S/C (Bartlett/Tregub) to approve the February 2, 2026 minutes. Vote: All Ayes.\n\nCommittee Action Items\n\nThe public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes.\n\nFollowing review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council.\n\n2. Referral to Establish a Citywide Local Density Bonus Program to Facilitate Lower-Cost Ownership Homes (Condominiums) From: Councilmember Kesarwani (Author), Councilmember Tregub (CoSponsor), Mayor Ishii (Co-Sponsor), Councilmember Blackaby (Co-Sponsor) Referred: January 26, 2026 Due: June 15, 2026\n\nRecommendation: Refer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible.\n\nThe fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the citywide local density bonus should apply to projects that have received a zoning permit since Jan. 1, 2024 or another retroactive date as appropriate to help jumpstart stalled rental development projects.\n\nCommittee Action Items\n\nFinancial Implications: See report\n\nContact: Rashi Kesarwani, Councilmember, District 1, (510) 981-7110 Action: 15 speakers. M/S/C (Bartlett/Lunaparra) to send the item to the City Council with a qualified positive recommendation and with the recommendation revised to read as follows:\n\nRefer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible.\n\nThe fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the local density bonus should apply citywide or downtown and provide language for at least two options for applicability:\n\n1. Projects that have vested prior to January 1, 2025 only; and\n\n2. All projects regardless of vesting date – and to consider a sunset date, or a progress report to help determine an appropriate sunset date. progress report to help determine an appropriate sunset date.\n\nThe reason for providing these two options is so that Council may consider economic conditions and the number of stalled projects at the time that the ordinance is under consideration.\n\nAnd further, to consider removing the exemption on the first 5,000 square feet for the affordable housing in-lieu fee.\n\nFurther, information from staff on whether it is financially feasible and operationally possible to provide Affordable Housing Trust funding to provide for below-marketrate condos on site.\n\nVote: All Ayes.\n\nUnscheduled Items\n\nThese items are not scheduled for discussion or action at this meeting. The Committee may schedule these items to the Action Calendar of a future Committee meeting.\n\nNone\n\nItems for Future Agendas\n\nNone\n\nAdjournment\n\nAction: M/S/C (Bartlett/Tregub) to adjourn the meeting. Vote: All Ayes.\n\nAdjourned at 12:11 p.m.\n\nI hereby certify that the foregoing is a true and correct record of the Land Use, Housing & Economic Development Committee meeting held on March 2, 2026.\n\n____________________________ Rose Thomsen, Deputy City Clerk\n\nCommunications\n\nCommunications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk Department at (510) 981-6908 or policycommittee@berkeleyca.gov.\n\nIgor Tregub, Councilmember District 4 Ben Bartlett, Councilmember District 3 Terry Taplin , Councilmember District 2\n\nCONSENT CALENDAR\n\nJune 9, 2026\n\nTo: Honorable Mayor and Members of the City Council From: Councilmembers Igor Tregub (Author), Councilmember Bartlett (CoSponsor), Councilmember Taplin (Co-Sponsor)\n\nSubject: Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards\n\nRECOMMENDATION\n\nAdopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage.\n\nCURRENT SITUATION AND ITS EFFECTS\n\nCalifornia’s Density Bonus Law (DBL) requires cities and counties to provide developers with increased density and regulatory concessions or incentives for qualifying housing projects that include specified percentages of affordable housing units. Local jurisdictions are generally required to approve these requests unless they demonstrate at least one of a narrow set of findings supported by substantial evidence that the concession or incentive either does not produce actual and identifiable cost reductions for affordable housing, would create a specific adverse impact on public health, safety, or protected historical property that cannot be feasibly mitigated without making the project unaffordable, or would violate state or federal law.1 Courts have interpreted\n\n> 1 Government Code Title 7, Division 1, Chapter 4.3, Section 65915 (d) (1) https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=65915&lawCode=GOV https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=65915&lawCode=GOV\n\nDensity Bonus Law broadly in recent years, limiting the ability of local governments to deny requested concessions and establishing presumptions in favor of developers seeking regulatory relief.2\n\nAs a result of these statutes and interpretations, housing developers in Berkeley have sought to use DBL concessions to exempt projects from the City’s local labor standards adopted through the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance.3 Effective January 1, 2024, the HARD HATS ordinance requires certain housing and commercial development projects to use apprenticeship programs and provide employer-sponsored healthcare benefits for construction workers in order to improve the recruitment, training, and retention of skilled workers. City leaders have viewed these standards as essential to supporting construction quality, workforce development, and equitable economic opportunity within Berkeley’s rapidly growing housing sector.\n\nIn two instances, Berkeley developers requested DBL concessions specifically to avoid compliance with these labor protections. The Berkeley Zoning Adjustments Board (ZAB) approved Use Permit #ZP 2024-0162 on 10/9/2025 and Use Permit #ZP2024-0182 on 11/13/2025. Both Use Permits were appealed by Weinberg, Roger & Rosenfeld on behalf of the Building and Construction Trades Council of Alameda County, AFL-CIO and the Northern California Carpenters Regional Council on 10/28/2025 and 12/1/2025, respectively. The City Council denied the appeals and affirmed the ZAB decisions on 2/23/2026 in part or in whole because the City’s authority to deny such concessions is significantly limited.4\n\nLabor organizations have raised concerns that DBL has been interpreted in ways that extend beyond its intended purpose and undermines worker protections adopted through local democratic processes. SB 1383 would clarify that local labor standards remain enforceable for projects receiving DBL benefits, preserving local authority to establish minimum labor protections within the broader affordable housing framework. Supporters of SB 1383 argue that preserving labor standards supports long-term economic stability, worker safety, and construction quality. They also note that construction workers disproportionately rely on public assistance programs when wages and benefits are inadequate, creating broader fiscal impacts for the state.\n\n> 2 https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-densitybonus-law bonus-law\n\n> 3 https://berkeley.municipal.codes/BMC/13.107.010\n\n> 4 https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-\n\n> 23%20Special%20Annotated%20Agenda%20-%20Council.pdf\n\nAs of April 29, 2026, no formal opposition to SB 1383 has been submitted. Supporters include the State Building & Construction Trades Council of California (Co-source); Western States Council of Sheet Metal Workers (Co-source); California Federation of Labor Unions, AFL-CIO; California Safety and Legislative Board, Smart – Transportation Division; California State Association of Electrical Workers; California State Pipe Trades Council; Construction Trades Workforce Initiative; District Council 16, International Union of Painters and Allied Trades; and Western States Council Sheet Metal, Air, Rail and Transportation.\n\nFINANCIAL IMPLICATIONS\n\nMinimal staff time associated with outreach to the recipients.\n\nENVIRONMENTAL SUSTAINABILITY\n\nThe City of Berkeley supports both affordable housing production and sustainable economic development. Ensuring a stable, well-trained construction workforce promotes high-quality infill development and long-term building performance. Supporting apprenticeship programs also advances workforce development pathways in the clean construction and green building sectors necessary to achieve California’s climate goals.\n\nCONTACT PERSON\n\nCouncilmember Igor Tregub, 510-981-7140, itregub@berkeleyca.gov\n\nAmy Johnson, Legislative Aide, amjohnson@berkeleyca.gov\n\nATTACHMENTS\n\n1. Resolution\n\n2. Fact Sheet\n\nRESOLUTION NO. ##,###N.S.\n\nRESOLUTION IN SUPPORT OF CALIFORNIA SENATE BILL 1383 (ARREGUÍN) RELATING TO DENSITY BONUS LAW AND LOCAL LABOR STANDARDS\n\nWHEREAS, Senate Bill (SB) 1383, which proposes to amend Section 65915 of the Government Code, was introduced to the State Legislature for consideration on February 20, 2026, and most recently amended on March 23, 2026; and\n\nWHEREAS, California’s Density Bonus Law was enacted to encourage affordable housing production by allowing developers to leverage density increases and regulatory concessions for qualifying housing developments containing affordable units; and\n\nWHEREAS, in 2023, the City of Berkeley adopted the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance to improve the recruitment, training, retention, safety, and economic stability of skilled construction workers through apprenticeship and healthcare requirements on qualifying development projects; and\n\nWHEREAS, housing development projects in Berkeley have sought exemptions from these labor standards through Density Bonus Law concessions, and the City’s ability to deny such requests has been constrained by existing state law and interpretations; and\n\nWHEREAS, the City of Berkeley supports policies that advance affordable housing production together with fair labor standards, economic justice, and responsible development practices and SB 1383 seeks to preserve local labor protections while continuing to support affordable housing production throughout California; and\n\nWHEREAS, SB 1383, if passed, will clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions; and\n\nNOW, THEREFORE, BE IT RESOLVED that the Berkeley City Council hereby registers its strong support to Senate Bill 1383; and\n\nBE IT FURTHER RESOLVED that a copy of this resolution will be sent to Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks; and\n\nBE IT FURTHER RESOLVED that the City of Berkeley reaffirms its commitment to both affordable housing production and strong labor protections that support safe working conditions, workforce development, construction quality, and equitable economic opportunities.\n\nPage 5 of 5\n\nSB 1383 – Housing development: density bonus: labor standards.\n\nSUMMARY_______________________________\n\nSB 1383 (Arreguín) clarifies California’s Density Bonus Law to ensure that essential construction labor standards cannot be waived when seeking concessions or incentives. The bill protects construction workers while maintaining the law’s goal of promoting affordable housing development.\n\nBACKGROUND__________________ ______\n\nCalifornia’s Density Bonus Law was established to incentivize the development of affordable housing by allowing developers to receive concessions such as increased density, reduced parking requirements, or other regulatory relief. The intent of the law is to balance increased housing production with responsible development practices. However, recent cases have demonstrated that developers have attempted to use these concessions to bypass critical labor protections.\n\nThese labor standards, including prevailing wage laws, apprenticeship requirements, and employer-sponsored health care, are foundational to ensuring a skilled, safe, and fairly compensated construction workforce.\n\nPROBLEM_______________________________\n\nRecent misuse of the Density Bonus Law has allowed developers to request waivers from core local labor protections under the guise of regulatory concessions.\n\nthreatens the stability of California’s construction workforce and the quality of housing development.\n\nSOLUTION_______________________________\n\nSB 1383 restores the original intent of the Density Bonus Law by clarifying that concessions and incentives cannot include the waiver of essential labor standards. The bill preserves key labor standards that support fair compensation, workforce development, and essential protections for workers in the construction industry.\n\nIn doing so, SB 1383 prevents the misuse of density bonus concessions to erode critical worker protections and ensures that housing development can continue without compromising the safety, training, and economic security of the workforce responsible for building it.\n\nCONTACT_______________________________ Luis Amezcua (916) 651-4007 Luis.Amezcua@sen.ca.gov\n\nSUPPORT ______________________________\n\n(Co-Sponsors) State Building and Construction Trades Council Western States Council of Sheet Metal Workers\n\nFor example, in Berkeley, developers sought exemptions from prevailing wage requirements, apprenticeship standards, and health care protections. This creates several serious issues, including undermining worker safety and economic security, weakening workforce training pipelines, creating unfair competition by undercutting responsible contractors, and misinterpreting the original intent of the Density Bonus Law. Allowing these waivers ultimately",
-  "content_markdown": "## **BERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE SPECIAL MEETING**\n\n**Monday, June 08, 2026 10:30 AM**\n\n2180 Milvia Street, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. [Attend this meeting remotely using Zoom. To request to speak, use the “raise hand” function in](https://cityofberkeley-info.zoomgov.com/j/1655459844) Zoom. To join by phone: Dial **1-669-254-5252 or 1-833-568-8864 (Toll Free)** and enter **Meeting ID: 165 545 9844** . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public [record, email policycommittee@berkeleyca.gov.  All Committee meetings are recorded.](mailto:policycommittee@berkeleyca.gov)\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\n**California Government Code Section 84308 (Levine Act)** Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\n## **AGENDA**\n\n### **Roll Call**\n\n## **Minutes for Approval**\n\n_Draft minutes for the Committee's consideration and approval._\n\n### **1. Minutes - March 2, 2026**\n\n## **Committee Action Items**\n\n_The public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes._\n\n_Following review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council._\n\n**2. Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards From: Councilmember Tregub (Author), Councilmember Bartlett (Co-Sponsor), Councilmember Taplin (Co-Sponsor) Referred Date: May 28, 2026 Due Date: November 12, 2026**\n\n**Recommendation:** Adopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage. **Financial Implications:** Staff time\n\nContact: Igor Tregub, Councilmember, District 4, (510) 981-7140\n\n## **Unscheduled Items**\n\n- **None**\n\n_These items are not scheduled for discussion or action at this meeting.  The Committee may schedule these items to the Action Calendar of a future Committee meeting._\n\n## **Items for Future Agendas**\n\n- **Requests by Committee Members to add items to the next agenda**\n\n## **Adjournment**\n\n_~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~_\n\n_Written communications addressed to the Land Use, Housing & Economic Development Committee and submitted to the City Clerk Department will be distributed to the Committee in advance of the meeting and retained as part of the official record._\n\n_This meeting will be conducted in accordance with the Brown Act, Government Code Section 54953 and applicable Executive Orders as issued by the Governor that are currently in effect. Members of the City Council who are not members of the standing committee may attend a standing committee meeting even if it results in a quorum being present, provided that the non-members only act as observers and do not participate in the meeting. If only one member of the Council who is not a member of the committee is present for the meeting, the member may participate in the meeting because less than a quorum of the full Council is present. Any member of the public may attend this meeting.  Questions regarding public participation may be addressed to the City Clerk Department (510) 981-6900._\n\n##### COMMUNICATION ACCESS INFORMATION:\n\nThis meeting is being held in a wheelchair accessible location. To request a disability-related accommodation(s) to participate in the meeting, including auxiliary aids or services, please contact the Disability Services specialist at <u>[ada@berkeleyca.gov, (510) 981-6418 (V), or (510) 981-6347 (TDD) at](mailto:ada@berkeleyca.gov)</u> least three business days before the meeting date. Attendees at public meetings are reminded that other attendees may be sensitive to various scents, whether natural or manufactured, in products and materials. Please help the City respect these needs.\n\n_~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~_\n\nI hereby certify that the agenda for this meeting of the Standing Committee of the Berkeley City Council was posted at the display case located near the walkway in front of the Maudelle Shirek Building, 2134 Martin Luther King Jr. Way, as well as on the City’s website, on June 4, 2026.\n\nMark Numainville, City Clerk\n\n## **Communications**\n\n_Communications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk [Department at (510) 981-6908 or policycommittee@berkeleyca.gov.](mailto:policycommittee@berkeleyca.gov)_\n\n## **BERKELEY CITY COUNCIL LAND USE, HOUSING, & ECONOMIC DEVELOPMENT COMMITTEE REGULAR MEETING MINUTES**\n\n## **Monday, March 2, 2026**\n\n## **10:00 AM**\n\nRedwood Room – 2180 Milvia Street, 6th Floor, Berkeley, CA 94704\n\nCommittee Members:\n\nCouncilmembers Ben Bartlett, Igor Tregub, and Cecilia Lunaparra Alternate: Councilmember Shoshana O’Keefe\n\nThis meeting will be conducted in a hybrid model with both in-person and virtual attendance. [Attend this meeting remotely using Zoom.  To request to speak, use the “raise hand” function in](https://cityofberkeley-info.zoomgov.com/j/1617621373) Zoom. To join by phone: Dial **1-669-254-5252 or 1-833-568-8864 (Toll Free)** and enter **Meeting ID: 161 762 1373** . To provide public comment, Press *9 and wait to be recognized by the Chair. To submit a written communication for the Committee’s consideration and inclusion in the public [record, email policycommittee@berkeleyca.gov.  All Committee meetings are recorded.](mailto:policycommittee@berkeleyca.gov)\n\nThis meeting will be conducted in accordance with the Brown Act, Government Code Section 54953. Any member of the public may attend this meeting, however, if you are feeling sick, please do not attend the meeting in person.\n\nPursuant to the City Council Rules of Procedure and State Law, the presiding officer may remove, or cause the removal of, an individual for disrupting the meeting. Prior to removing an individual, the presiding officer shall warn the individual that their behavior is disrupting the meeting and that their failure to cease their behavior may result in their removal. The presiding officer may then remove the individual if they do not promptly cease their disruptive behavior. “Disrupting” means engaging in behavior during a meeting of a legislative body that actually disrupts, disturbs, impedes, or renders infeasible the orderly conduct of the meeting and includes, but is not limited to, a failure to comply with reasonable and lawful regulations adopted by a legislative body, or engaging in behavior that constitutes use of force or a true threat of force.\n\n**California Government Code Section 84308 (Levine Act)** Parties to a proceeding involving a license, permit, or other entitlement for use are required to disclose if they made contributions over $500 within the prior 12 months to any City employee or officer. Parties and participants with a financial interest are prohibited from making more than $500 in contributions to a decisionmaker for the 12 months after the final decision is rendered on the proceeding. The above contribution disclosures and restrictions do not apply when the proceeding is competitively bid, or involves a personnel or labor contract. For more information, see Government Code Section 84308.\n\n## **MINUTES**\n\n**Roll Call:** 10:08 a.m.\n\n**Present:** Tregub, Lunaparra, Bartlett\n\n**Public Comment on Non-Agenda Matters –** 2 speakers.\n\n## **Minutes for Approval**\n\n_Draft minutes for the Committee's consideration and approval._\n\n### **1. Minutes - February 2, 2026**\n\n**Action:** M/S/C (Bartlett/Tregub) to approve the February 2, 2026 minutes. **Vote:** All Ayes.\n\n## **Committee Action Items**\n\n_The public may comment on each item listed on the agenda for action as the item is taken up. The Chair will determine the number of persons interested in speaking on each item. Up to ten (10) speakers may speak for two minutes. If there are more than ten persons interested in speaking, the Chair may limit the public comment for all speakers to one minute per speaker. Speakers are permitted to yield their time to one other speaker, however no one speaker shall have more than four minutes._\n\n_Following review and discussion of the items listed below, the Committee may continue an item to a future committee meeting, or refer the item to the City Council._\n\n### **2. Referral to Establish a Citywide Local Density Bonus Program to Facilitate Lower-Cost Ownership Homes (Condominiums) From: Councilmember Kesarwani (Author), Councilmember Tregub (CoSponsor), Mayor Ishii (Co-Sponsor), Councilmember Blackaby (Co-Sponsor) Referred: January 26, 2026 Due: June 15, 2026**\n\n**Recommendation:** Refer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible.\n\nThe fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the citywide local density bonus should apply to projects that have received a zoning permit since Jan. 1, 2024 or another retroactive date as appropriate to help jumpstart stalled rental development projects.\n\n## **Committee Action Items**\n\n**Financial Implications:** See report\n\nContact: Rashi Kesarwani, Councilmember, District 1, (510) 981-7110 **Action:** 15 speakers.  M/S/C (Bartlett/Lunaparra) to send the item to the City Council with a qualified positive recommendation and with the recommendation revised to read as follows:\n\n_Refer to the City Manager to develop a citywide local density bonus modelled after the state density bonus that would incentivize new condominium development by allowing condo projects to take advantage of the same densities, bonuses, waivers, and concessions available under state density bonus law. Under the local density bonus, however, condo projects would be able to pay the current in-lieu affordable housing fee to the City’s Housing Trust Fund for all units, rather than create on-site for-sale below-market-rate condo units—a requirement under state density bonus law that renders larger-scale condo development infeasible._\n\n_The fiscal and policy goals of this proposed citywide local density bonus are to help stalled rental residential projects in our downtown reach feasibility as condo projects, which will provide affordable housing in-lieu fee revenue, property tax revenue, serve as an economic force multiplier for our downtown, and provide much-needed ownership opportunities for young families seeking a starter home and aging residents seeking to downsize. Further, the local density bonus should apply citywide or downtown and provide language for at least two options for applicability:_\n\n_1. Projects that have vested prior to January 1, 2025 only; and_\n\n_2. All projects regardless of vesting date – and to consider a sunset date, or a progress report to help determine an appropriate sunset date._\n\n_The reason for providing these two options is so that Council may consider economic conditions and the number of stalled projects at the time that the ordinance is under consideration._\n\n_And further, to consider removing the exemption on the first 5,000 square feet for the affordable housing in-lieu fee._\n\n_Further, information from staff on whether it is financially feasible and operationally possible to provide Affordable Housing Trust funding to provide for below-marketrate condos on site._\n\n**Vote:** All Ayes.\n\n## **Unscheduled Items**\n\n_These items are not scheduled for discussion or action at this meeting.  The Committee may schedule these items to the Action Calendar of a future Committee meeting._\n\n- None\n\n## **Items for Future Agendas**\n\n- None\n\n## **Adjournment**\n\n**Action:** M/S/C (Bartlett/Tregub) to adjourn the meeting. **Vote:** All Ayes.\n\nAdjourned at 12:11 p.m.\n\nI hereby certify that the foregoing is a true and correct record of the Land Use, Housing & Economic Development Committee meeting held on March 2, 2026.\n\n____________________________ Rose Thomsen, Deputy City Clerk\n\n## **Communications**\n\n_Communications submitted to City Council Policy Committees are on file in the City Clerk Department at 2180 Milvia Street, 1st Floor, Berkeley, CA, and are available upon request by contacting the City Clerk [Department at (510) 981-6908 or policycommittee@berkeleyca.gov.](mailto:policycommittee@berkeleyca.gov)_\n\n**Igor Tregub,** Councilmember District 4 **Ben Bartlett,** Councilmember District 3 **Terry Taplin** , Councilmember District 2\n\n<u>CONSENT CALENDAR</u>\n\nJune 9, 2026\n\nTo: Honorable Mayor and Members of the City Council From: Councilmembers Igor Tregub (Author), Councilmember Bartlett (CoSponsor), Councilmember Taplin (Co-Sponsor)\n\nSubject: Adopt a Resolution in Support of California Senate Bill (SB) 1383 (Arreguín): Housing Development: Density Bonus: Labor Standards\n\n### <u>RECOMMENDATION</u>\n\nAdopt a Resolution in support of California Senate Bill (SB) 1383 (Arreguín), which would clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions, and distribute copies to California Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks to support its passage.\n\n### <u>CURRENT SITUATION AND ITS EFFECTS</u>\n\nCalifornia’s Density Bonus Law (DBL) requires cities and counties to provide developers with increased density and regulatory concessions or incentives for qualifying housing projects that include specified percentages of affordable housing units. Local jurisdictions are generally required to approve these requests unless they demonstrate at least one of a narrow set of findings supported by substantial evidence that the concession or incentive either does not produce actual and identifiable cost reductions for affordable housing, would create a specific adverse impact on public health, safety, or protected historical property that cannot be feasibly mitigated without making the project unaffordable, or would violate state or federal law.<sup>1</sup> Courts have interpreted\n\n> 1 Government Code Title 7, Division 1, Chapter 4.3, Section 65915 (d) (1) <u>https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=65915&lawCode=GOV</u>\n\nDensity Bonus Law broadly in recent years, limiting the ability of local governments to deny requested concessions and establishing presumptions in favor of developers seeking regulatory relief.<sup>2</sup>\n\nAs a result of these statutes and interpretations, housing developers in Berkeley have sought to use DBL concessions to exempt projects from the City’s local labor standards adopted through the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance.<sup>3</sup> Effective January 1, 2024, the HARD HATS ordinance requires certain housing and commercial development projects to use apprenticeship programs and provide employer-sponsored healthcare benefits for construction workers in order to improve the recruitment, training, and retention of skilled workers. City leaders have viewed these standards as essential to supporting construction quality, workforce development, and equitable economic opportunity within Berkeley’s rapidly growing housing sector.\n\nIn two instances, Berkeley developers requested DBL concessions specifically to avoid compliance with these labor protections. The Berkeley Zoning Adjustments Board (ZAB) approved Use Permit #ZP 2024-0162 on 10/9/2025 and Use Permit #ZP2024-0182 on 11/13/2025. Both Use Permits were appealed by Weinberg, Roger & Rosenfeld on behalf of the Building and Construction Trades Council of Alameda County, AFL-CIO and the Northern California Carpenters Regional Council on 10/28/2025 and 12/1/2025, respectively. The City Council denied the appeals and affirmed the ZAB decisions on 2/23/2026 in part or in whole because the City’s authority to deny such concessions is significantly limited.<sup>4</sup>\n\nLabor organizations have raised concerns that DBL has been interpreted in ways that extend beyond its intended purpose and undermines worker protections adopted through local democratic processes. SB 1383 would clarify that local labor standards remain enforceable for projects receiving DBL benefits, preserving local authority to establish minimum labor protections within the broader affordable housing framework. Supporters of SB 1383 argue that preserving labor standards supports long-term economic stability, worker safety, and construction quality. They also note that construction workers disproportionately rely on public assistance programs when wages and benefits are inadequate, creating broader fiscal impacts for the state.\n\n> 2 <u>[https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-density-](https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-density-bonus-law) [bonus-law](https://www.hklaw.com/en/insights/publications/2022/06/california-courts-of-appeal-strengthen-density-bonus-law)</u>\n\n> 3 <u>https://berkeley.municipal.codes/BMC/13.107.010</u>\n\n> 4 <u>[https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-](https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-23%20Special%20Annotated%20Agenda%20-%20Council.pdf)</u>\n\n> <u>[23%20Special%20Annotated%20Agenda%20-%20Council.pdf](https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-02-23%20Special%20Annotated%20Agenda%20-%20Council.pdf)</u>\n\nAs of April 29, 2026, no formal opposition to SB 1383 has been submitted. Supporters include the State Building & Construction Trades Council of California (Co-source); Western States Council of Sheet Metal Workers (Co-source); California Federation of Labor Unions, AFL-CIO; California Safety and Legislative Board, Smart – Transportation Division; California State Association of Electrical Workers; California State Pipe Trades Council; Construction Trades Workforce Initiative; District Council 16, International Union of Painters and Allied Trades; and Western States Council Sheet Metal, Air, Rail and Transportation.\n\n### <u>FINANCIAL IMPLICATIONS</u>\n\nMinimal staff time associated with outreach to the recipients.\n\n### <u>ENVIRONMENTAL SUSTAINABILITY</u>\n\nThe City of Berkeley supports both affordable housing production and sustainable economic development. Ensuring a stable, well-trained construction workforce promotes high-quality infill development and long-term building performance. Supporting apprenticeship programs also advances workforce development pathways in the clean construction and green building sectors necessary to achieve California’s climate goals.\n\n### <u>CONTACT PERSON</u>\n\nCouncilmember Igor Tregub, 510-981-7140, <u>[itregub@berkeleyca.gov](mailto:itregub@berkeleyca.gov)</u>\n\nAmy Johnson, Legislative Aide, <u>[amjohnson@berkeleyca.gov](mailto:amjohnson@berkeleyca.gov)</u>\n\n### <u>ATTACHMENTS</u>\n\n1. Resolution\n\n2. Fact Sheet\n\n### **RESOLUTION NO. ##,###N.S.**\n\n### **RESOLUTION IN SUPPORT OF CALIFORNIA SENATE BILL 1383 (ARREGUÍN) RELATING TO DENSITY BONUS LAW AND LOCAL LABOR STANDARDS**\n\n**WHEREAS,** Senate Bill (SB) 1383, which proposes to amend Section 65915 of the Government Code, was introduced to the State Legislature for consideration on February 20, 2026, and most recently amended on March 23, 2026; and\n\n**WHEREAS,** California’s Density Bonus Law was enacted to encourage affordable housing production by allowing developers to leverage density increases and regulatory concessions for qualifying housing developments containing affordable units; and\n\n**WHEREAS,** in 2023, the City of Berkeley adopted the “Helping Achieve Responsible Development with Healthcare and Apprenticeship Training Standards” (HARD HATS) Ordinance to improve the recruitment, training, retention, safety, and economic stability of skilled construction workers through apprenticeship and healthcare requirements on qualifying development projects; and\n\n**WHEREAS,** housing development projects in Berkeley have sought exemptions from these labor standards through Density Bonus Law concessions, and the City’s ability to deny such requests has been constrained by existing state law and interpretations; and\n\n**WHEREAS,** the City of Berkeley supports policies that advance affordable housing production together with fair labor standards, economic justice, and responsible development practices and SB 1383 seeks to preserve local labor protections while continuing to support affordable housing production throughout California; and\n\n**WHEREAS,** SB 1383, if passed, will clarify that developers may not use concessions or incentives under California’s Density Bonus Law to waive or reduce local labor standards relating to wages, apprenticeship requirements, healthcare benefits, or working conditions; and\n\n**NOW, THEREFORE, BE IT RESOLVED** that the Berkeley City Council hereby registers its strong support to Senate Bill 1383; and\n\n**BE IT FURTHER RESOLVED** that a copy of this resolution will be sent to Governor Gavin Newsom, Senator Jesse Arreguín, and Assemblymember Buffy Wicks; and\n\n**BE IT FURTHER RESOLVED** that the City of Berkeley reaffirms its commitment to both affordable housing production and strong labor protections that support safe working conditions, workforce development, construction quality, and equitable economic opportunities.\n\n##### Page 5 of 5\n\n# **SB 1383 – Housing development: density bonus: labor standards.**\n\n#### **<u>SUMMARY_______________________________</u>**\n\nSB 1383 (Arreguín) clarifies California’s Density Bonus Law to ensure that essential construction labor standards cannot be waived when seeking concessions or incentives. The bill protects construction workers while maintaining the law’s goal of promoting affordable housing development.\n\n#### **<u>BACKGROUND__________________      ______</u>**\n\nCalifornia’s Density Bonus Law was established to incentivize the development of affordable housing by allowing developers to receive concessions such as increased density, reduced parking requirements, or other regulatory relief. The intent of the law is to balance increased housing production with responsible development practices. However, recent cases have demonstrated that developers have attempted to use these concessions to bypass critical labor protections.\n\nThese labor standards, including prevailing wage laws, apprenticeship requirements, and employer-sponsored health care, are foundational to ensuring a skilled, safe, and fairly compensated construction workforce.\n\n#### **<u>PROBLEM_______________________________</u>**\n\nRecent misuse of the Density Bonus Law has allowed developers to request waivers from core local labor protections under the guise of regulatory concessions.\n\nthreatens the stability of California’s construction workforce and the quality of housing development.\n\n#### **<u>SOLUTION_______________________________</u>**\n\nSB 1383 restores the original intent of the Density Bonus Law by clarifying that concessions and incentives cannot include the waiver of essential labor standards. The bill preserves key labor standards that support fair compensation, workforce development, and essential protections for workers in the construction industry.\n\nIn doing so, SB 1383 prevents the misuse of density bonus concessions to erode critical worker protections and ensures that housing development can continue without compromising the safety, training, and economic security of the workforce responsible for building it.\n\n**<u>CONTACT_______________________________</u>** Luis Amezcua (916) 651-4007 <u>[Luis.Amezcua@sen.ca.gov](mailto:Luis.Amezcua@sen.ca.gov)</u>\n\n#### **<u>SUPPORT    ______________________________</u>**\n\n(Co-Sponsors) State Building and Construction Trades Council Western States Council of Sheet Metal Workers\n\nFor example, in Berkeley, developers sought exemptions from prevailing wage requirements, apprenticeship standards, and health care protections. This creates several serious issues, including undermining worker safety and economic security, weakening workforce training pipelines, creating unfair competition by undercutting responsible contractors, and misinterpreting the original intent of the Density Bonus Law. Allowing these waivers ultimately",
-  "matched_keywords": [
-    {
-      "keyword": "Land Use",
-      "matched_text": "LAND USE",
-      "start": 22,
-      "end": 30
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "HOUSING",
-      "start": 32,
-      "end": 39
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "Housing",
-      "start": 3500,
-      "end": 3507
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 3521,
-      "end": 3534
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 3904,
-      "end": 3917
-    },
-    {
-      "keyword": "Land Use",
-      "matched_text": "Land Use",
-      "start": 4709,
-      "end": 4717
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "Housing",
-      "start": 4719,
-      "end": 4726
-    },
-    {
-      "keyword": "Land Use",
-      "matched_text": "LAND USE",
-      "start": 7001,
-      "end": 7009
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "HOUSING",
-      "start": 7011,
-      "end": 7018
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 10671,
-      "end": 10684
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 11002,
-      "end": 11015
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 11041,
-      "end": 11054
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 11230,
-      "end": 11243
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 11265,
-      "end": 11278
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 11345,
-      "end": 11363
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "Housing",
-      "start": 11382,
-      "end": 11389
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 11508,
-      "end": 11521
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 11643,
-      "end": 11656
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 11777,
-      "end": 11795
-    },
-    {
-      "keyword": "Property",
-      "matched_text": "property",
-      "start": 11817,
-      "end": 11825
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 12054,
-      "end": 12067
-    },
-    {
-      "keyword": "Zoning",
-      "matched_text": "zoning",
-      "start": 12114,
-      "end": 12120
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 12611,
-      "end": 12624
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 12650,
-      "end": 12663
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 12839,
-      "end": 12852
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 12874,
-      "end": 12887
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 12954,
-      "end": 12972
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "Housing",
-      "start": 12991,
-      "end": 12998
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 13117,
-      "end": 13130
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 13252,
-      "end": 13265
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 13386,
-      "end": 13404
-    },
-    {
-      "keyword": "Property",
-      "matched_text": "property",
-      "start": 13426,
-      "end": 13434
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 13654,
-      "end": 13667
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 14312,
-      "end": 14330
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "Affordable Housing",
-      "start": 14453,
-      "end": 14471
-    },
-    {
-      "keyword": "Land Use",
-      "matched_text": "Land Use",
-      "start": 14958,
-      "end": 14966
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "Housing",
-      "start": 14968,
-      "end": 14975
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "Housing",
-      "start": 15795,
-      "end": 15802
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 15816,
-      "end": 15829
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 16035,
-      "end": 16048
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 16373,
-      "end": 16386
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 16527,
-      "end": 16534
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 16582,
-      "end": 16600
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 16877,
-      "end": 16895
-    },
-    {
-      "keyword": "Property",
-      "matched_text": "property",
-      "start": 16986,
-      "end": 16994
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 17406,
-      "end": 17419
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 17654,
-      "end": 17661
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 17985,
-      "end": 17992
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 18399,
-      "end": 18406
-    },
-    {
-      "keyword": "Zoning",
-      "matched_text": "Zoning",
-      "start": 18556,
-      "end": 18562
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 19492,
-      "end": 19510
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 20936,
-      "end": 20954
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "DENSITY BONUS",
-      "start": 21603,
-      "end": 21616
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 21894,
-      "end": 21907
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 21937,
-      "end": 21955
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 22062,
-      "end": 22069
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 22499,
-      "end": 22506
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 22598,
-      "end": 22611
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 22804,
-      "end": 22822
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 23008,
-      "end": 23026
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 23181,
-      "end": 23194
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 23697,
-      "end": 23715
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "Housing",
-      "start": 23901,
-      "end": 23908
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 23922,
-      "end": 23935
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 24037,
-      "end": 24050
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 24251,
-      "end": 24269
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 24334,
-      "end": 24347
-    },
-    {
-      "keyword": "Affordable Housing",
-      "matched_text": "affordable housing",
-      "start": 24402,
-      "end": 24420
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 24598,
-      "end": 24605
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 25067,
-      "end": 25080
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 25287,
-      "end": 25294
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 25394,
-      "end": 25407
-    },
-    {
-      "keyword": "Density Bonus",
-      "matched_text": "density bonus",
-      "start": 25721,
-      "end": 25734
-    },
-    {
-      "keyword": "Housing",
-      "matched_text": "housing",
-      "start": 25801,
-      "end": 25808
     },
     {
-      "keyword": "Density Bonus",
-      "matched_text": "Density Bonus",
-      "start": 26583,
-      "end": 26596
+      "keyword": "Density",
+      "matched_text": "Density",
+      "start": 41134,
+      "end": 41141
     }
   ]
 }

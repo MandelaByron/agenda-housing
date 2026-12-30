@@ -36,6 +36,7 @@ class LegistarSpider(scrapy.Spider):
         "https://sanmateocounty.legistar.com/Calendar.aspx",
         "https://dublin.legistar.com/Calendar.aspx",
         "https://hercules.legistar.com/Calendar.aspx",
+        "https://sanpablo.legistar.com/Calendar.aspx",
     ]
 
     custom_settings = {
