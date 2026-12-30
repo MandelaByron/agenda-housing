@@ -164,7 +164,6 @@ jobs:
     needs: [build]
     environment:
       name: production
-      url: http://${{ secrets.VPS_HOST }}:8000
     steps:
       - name: Rolling deploy over SSH
         uses: appleboy/ssh-action@v1.2.5
