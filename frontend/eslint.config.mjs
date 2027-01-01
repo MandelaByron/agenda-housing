@@ -1,20 +1,15 @@
-import { dirname } from "path";
-import { fileURLToPath } from "url";
-import { FlatCompat } from "@eslint/eslintrc";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTypescript from "eslint-config-next/typescript";
 import jsxA11y from "eslint-plugin-jsx-a11y";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-const compat = new FlatCompat({ baseDirectory: __dirname });
-
 const eslintConfig = [
-  ...compat.extends("next/core-web-vitals", "next/typescript"),
+  ...nextVitals,
+  ...nextTypescript,
   {
     ignores: [".next/", "node_modules/", "out/", "next-env.d.ts"],
   },
   // Accessibility: enforce the jsx-a11y recommended ruleset explicitly.
-  // next/core-web-vitals (loaded via FlatCompat above) already registers the
+  // next/core-web-vitals (loaded above) already registers the
   // "jsx-a11y" plugin but only enables a small subset of its rules, so we
   // re-use that plugin registration and turn on the full recommended ruleset.
   {
